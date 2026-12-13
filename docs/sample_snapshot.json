@@ -1,0 +1,5429 @@
+{
+  "schema_version": "1",
+  "generated_at": "2026-12-13T02:30:00Z",
+  "data_through": "2026-12-12",
+  "default_period": "30d",
+  "periods": [
+    "7d",
+    "30d",
+    "90d"
+  ],
+  "meta": {
+    "refreshed": "Refreshed daily 02:30 UTC",
+    "source": "Source: Databricks · cartflixai lakehouse · Kafka + MySQL",
+    "currency": "USD",
+    "filters": {
+      "date": {
+        "supported": true,
+        "options": [
+          {
+            "key": "7d",
+            "label": "Last 7 days"
+          },
+          {
+            "key": "30d",
+            "label": "Last 30 days"
+          },
+          {
+            "key": "90d",
+            "label": "Last 90 days"
+          }
+        ]
+      },
+      "country": {
+        "supported": false
+      },
+      "plan": {
+        "supported": false
+      },
+      "device": {
+        "supported": false
+      },
+      "category": {
+        "supported": false
+      },
+      "uploaded_by": {
+        "supported": false
+      },
+      "type": {
+        "supported": false
+      },
+      "source": {
+        "supported": false
+      },
+      "status": {
+        "supported": false
+      }
+    }
+  },
+  "tabs": {
+    "overview": {
+      "7d": {
+        "kpis": [
+          {
+            "label": "Total views",
+            "value": 70,
+            "prev": 61,
+            "unit": "count",
+            "change": 14.8,
+            "change_type": "pct",
+            "better": "up",
+            "tracked": true
+          },
+          {
+            "label": "Monthly active users",
+            "value": 3,
+            "prev": 2,
+            "unit": "count",
+            "change": 50.0,
+            "change_type": "pct",
+            "better": "up",
+            "tracked": true
+          },
+          {
+            "label": "Avg watch time",
+            "value": 412,
+            "prev": 386,
+            "unit": "seconds",
+            "change": 6.7,
+            "change_type": "pct",
+            "better": "up",
+            "tracked": true
+          },
+          {
+            "label": "New sign-ups",
+            "value": 2,
+            "prev": 3,
+            "unit": "count",
+            "change": -33.3,
+            "change_type": "pct",
+            "better": "up",
+            "tracked": true
+          },
+          {
+            "label": "Paid subscribers",
+            "value": 1,
+            "prev": 1,
+            "unit": "count",
+            "change": 0.0,
+            "change_type": "pct",
+            "better": "up",
+            "tracked": true
+          },
+          {
+            "label": "Revenue",
+            "value": 0.0,
+            "prev": 0.0,
+            "unit": "usd",
+            "change": null,
+            "change_type": "pct",
+            "better": "up",
+            "tracked": true
+          }
+        ],
+        "daily_views": {
+          "points": [
+            {
+              "date": "2026-12-06",
+              "views": 13
+            },
+            {
+              "date": "2026-12-07",
+              "views": 7
+            },
+            {
+              "date": "2026-12-08",
+              "views": 15
+            },
+            {
+              "date": "2026-12-09",
+              "views": 4
+            },
+            {
+              "date": "2026-12-10",
+              "views": 5
+            },
+            {
+              "date": "2026-12-11",
+              "views": 20
+            },
+            {
+              "date": "2026-12-12",
+              "views": 6
+            }
+          ],
+          "peak": 20,
+          "avg_per_day": 10.0
+        },
+        "users_by_plan": {
+          "total": 12,
+          "plans": [
+            {
+              "plan": "Free",
+              "users": 11,
+              "pct": 91.7
+            },
+            {
+              "plan": "Watch",
+              "users": 1,
+              "pct": 8.3
+            },
+            {
+              "plan": "Creator",
+              "users": 0,
+              "pct": 0.0
+            },
+            {
+              "plan": "Studio",
+              "users": 0,
+              "pct": 0.0
+            }
+          ]
+        },
+        "views_by_country": [
+          {
+            "country": "Pakistan",
+            "views": 43
+          },
+          {
+            "country": "United States",
+            "views": 7
+          },
+          {
+            "country": "Singapore",
+            "views": 5
+          },
+          {
+            "country": "Saudi Arabia",
+            "views": 4
+          },
+          {
+            "country": "Philippines",
+            "views": 3
+          },
+          {
+            "country": "Jordan",
+            "views": 2
+          }
+        ],
+        "funnel": [
+          {
+            "step": "Visited site or app",
+            "people": 18,
+            "pct": 100.0
+          },
+          {
+            "step": "Signed up",
+            "people": 3,
+            "pct": 16.7
+          },
+          {
+            "step": "Watched 1+ video",
+            "people": 2,
+            "pct": 11.1
+          },
+          {
+            "step": "Watched 5+ videos",
+            "people": 0,
+            "pct": 0.0
+          },
+          {
+            "step": "Bought a paid plan",
+            "people": 0,
+            "pct": 0.0
+          }
+        ],
+        "watch_time_by_device": [
+          {
+            "device": "Mobile app",
+            "pct": 46.0
+          },
+          {
+            "device": "Mobile web",
+            "pct": 31.0
+          },
+          {
+            "device": "Desktop",
+            "pct": 23.0
+          },
+          {
+            "device": "Smart TV",
+            "pct": 0.0
+          }
+        ],
+        "ai_generations_this_month": 3,
+        "top_videos": [
+          {
+            "rank": 1,
+            "video_id": 103,
+            "title": "How to Train Your Dragon (2010)",
+            "category": "Adventure",
+            "views": 48,
+            "avg_watch_seconds": 1310,
+            "completion_pct": 29.4,
+            "likes": 3
+          },
+          {
+            "rank": 2,
+            "video_id": 88,
+            "title": "Tom and Jerry: The Movie",
+            "category": "Comedy",
+            "views": 41,
+            "avg_watch_seconds": 980,
+            "completion_pct": 41.0,
+            "likes": 2
+          },
+          {
+            "rank": 3,
+            "video_id": 61,
+            "title": "Paw Patrol: Ready Race Rescue",
+            "category": "Kids",
+            "views": 37,
+            "avg_watch_seconds": 840,
+            "completion_pct": 55.2,
+            "likes": 2
+          },
+          {
+            "rank": 4,
+            "video_id": 45,
+            "title": "Spider-Man: Into the Spider-Verse",
+            "category": "Superhero",
+            "views": 33,
+            "avg_watch_seconds": 1120,
+            "completion_pct": 38.7,
+            "likes": 1
+          },
+          {
+            "rank": 5,
+            "video_id": 72,
+            "title": "Kung Fu Panda",
+            "category": "Adventure",
+            "views": 29,
+            "avg_watch_seconds": 760,
+            "completion_pct": 47.5,
+            "likes": 1
+          },
+          {
+            "rank": 6,
+            "video_id": 19,
+            "title": "AI Cartoon: Cat Pilot",
+            "category": "AI generated",
+            "views": 26,
+            "avg_watch_seconds": 95,
+            "completion_pct": 81.0,
+            "likes": 1
+          }
+        ],
+        "weekly_revenue": {
+          "total": 0.0,
+          "weeks": [
+            {
+              "week_start": "2026-11-15",
+              "label": "Wk 1",
+              "ads": null,
+              "subscriptions": 0.0
+            },
+            {
+              "week_start": "2026-11-22",
+              "label": "Wk 2",
+              "ads": null,
+              "subscriptions": 0.0
+            },
+            {
+              "week_start": "2026-11-29",
+              "label": "Wk 3",
+              "ads": null,
+              "subscriptions": 0.0
+            },
+            {
+              "week_start": "2026-12-06",
+              "label": "Wk 4",
+              "ads": null,
+              "subscriptions": 0.0
+            }
+          ],
+          "totals": {
+            "ads": null,
+            "subscriptions": 0.0
+          },
+          "ads_tracked": false
+        }
+      },
+      "30d": {
+        "kpis": [
+          {
+            "label": "Total views",
+            "value": 360,
+            "prev": 316,
+            "unit": "count",
+            "change": 13.9,
+            "change_type": "pct",
+            "better": "up",
+            "tracked": true
+          },
+          {
+            "label": "Monthly active users",
+            "value": 5,
+            "prev": 3,
+            "unit": "count",
+            "change": 66.7,
+            "change_type": "pct",
+            "better": "up",
+            "tracked": true
+          },
+          {
+            "label": "Avg watch time",
+            "value": 412,
+            "prev": 386,
+            "unit": "seconds",
+            "change": 6.7,
+            "change_type": "pct",
+            "better": "up",
+            "tracked": true
+          },
+          {
+            "label": "New sign-ups",
+            "value": 4,
+            "prev": 3,
+            "unit": "count",
+            "change": 33.3,
+            "change_type": "pct",
+            "better": "up",
+            "tracked": true
+          },
+          {
+            "label": "Paid subscribers",
+            "value": 1,
+            "prev": 1,
+            "unit": "count",
+            "change": 0.0,
+            "change_type": "pct",
+            "better": "up",
+            "tracked": true
+          },
+          {
+            "label": "Revenue",
+            "value": 0.0,
+            "prev": 0.0,
+            "unit": "usd",
+            "change": null,
+            "change_type": "pct",
+            "better": "up",
+            "tracked": true
+          }
+        ],
+        "daily_views": {
+          "points": [
+            {
+              "date": "2026-11-13",
+              "views": 14
+            },
+            {
+              "date": "2026-11-14",
+              "views": 21
+            },
+            {
+              "date": "2026-11-15",
+              "views": 4
+            },
+            {
+              "date": "2026-11-16",
+              "views": 19
+            },
+            {
+              "date": "2026-11-17",
+              "views": 9
+            },
+            {
+              "date": "2026-11-18",
+              "views": 4
+            },
+            {
+              "date": "2026-11-19",
+              "views": 5
+            },
+            {
+              "date": "2026-11-20",
+              "views": 16
+            },
+            {
+              "date": "2026-11-21",
+              "views": 16
+            },
+            {
+              "date": "2026-11-22",
+              "views": 5
+            },
+            {
+              "date": "2026-11-23",
+              "views": 10
+            },
+            {
+              "date": "2026-11-24",
+              "views": 5
+            },
+            {
+              "date": "2026-11-25",
+              "views": 20
+            },
+            {
+              "date": "2026-11-26",
+              "views": 16
+            },
+            {
+              "date": "2026-11-27",
+              "views": 4
+            },
+            {
+              "date": "2026-11-28",
+              "views": 21
+            },
+            {
+              "date": "2026-11-29",
+              "views": 6
+            },
+            {
+              "date": "2026-11-30",
+              "views": 10
+            },
+            {
+              "date": "2026-12-01",
+              "views": 21
+            },
+            {
+              "date": "2026-12-02",
+              "views": 4
+            },
+            {
+              "date": "2026-12-03",
+              "views": 21
+            },
+            {
+              "date": "2026-12-04",
+              "views": 21
+            },
+            {
+              "date": "2026-12-05",
+              "views": 15
+            },
+            {
+              "date": "2026-12-06",
+              "views": 4
+            },
+            {
+              "date": "2026-12-07",
+              "views": 10
+            },
+            {
+              "date": "2026-12-08",
+              "views": 4
+            },
+            {
+              "date": "2026-12-09",
+              "views": 20
+            },
+            {
+              "date": "2026-12-10",
+              "views": 7
+            },
+            {
+              "date": "2026-12-11",
+              "views": 12
+            },
+            {
+              "date": "2026-12-12",
+              "views": 16
+            }
+          ],
+          "peak": 21,
+          "avg_per_day": 12.0
+        },
+        "users_by_plan": {
+          "total": 12,
+          "plans": [
+            {
+              "plan": "Free",
+              "users": 11,
+              "pct": 91.7
+            },
+            {
+              "plan": "Watch",
+              "users": 1,
+              "pct": 8.3
+            },
+            {
+              "plan": "Creator",
+              "users": 0,
+              "pct": 0.0
+            },
+            {
+              "plan": "Studio",
+              "users": 0,
+              "pct": 0.0
+            }
+          ]
+        },
+        "views_by_country": [
+          {
+            "country": "Pakistan",
+            "views": 223
+          },
+          {
+            "country": "United States",
+            "views": 36
+          },
+          {
+            "country": "Singapore",
+            "views": 28
+          },
+          {
+            "country": "Saudi Arabia",
+            "views": 21
+          },
+          {
+            "country": "Philippines",
+            "views": 18
+          },
+          {
+            "country": "Jordan",
+            "views": 10
+          }
+        ],
+        "funnel": [
+          {
+            "step": "Visited site or app",
+            "people": 18,
+            "pct": 100.0
+          },
+          {
+            "step": "Signed up",
+            "people": 3,
+            "pct": 16.7
+          },
+          {
+            "step": "Watched 1+ video",
+            "people": 2,
+            "pct": 11.1
+          },
+          {
+            "step": "Watched 5+ videos",
+            "people": 0,
+            "pct": 0.0
+          },
+          {
+            "step": "Bought a paid plan",
+            "people": 0,
+            "pct": 0.0
+          }
+        ],
+        "watch_time_by_device": [
+          {
+            "device": "Mobile app",
+            "pct": 46.0
+          },
+          {
+            "device": "Mobile web",
+            "pct": 31.0
+          },
+          {
+            "device": "Desktop",
+            "pct": 23.0
+          },
+          {
+            "device": "Smart TV",
+            "pct": 0.0
+          }
+        ],
+        "ai_generations_this_month": 3,
+        "top_videos": [
+          {
+            "rank": 1,
+            "video_id": 103,
+            "title": "How to Train Your Dragon (2010)",
+            "category": "Adventure",
+            "views": 48,
+            "avg_watch_seconds": 1310,
+            "completion_pct": 29.4,
+            "likes": 3
+          },
+          {
+            "rank": 2,
+            "video_id": 88,
+            "title": "Tom and Jerry: The Movie",
+            "category": "Comedy",
+            "views": 41,
+            "avg_watch_seconds": 980,
+            "completion_pct": 41.0,
+            "likes": 2
+          },
+          {
+            "rank": 3,
+            "video_id": 61,
+            "title": "Paw Patrol: Ready Race Rescue",
+            "category": "Kids",
+            "views": 37,
+            "avg_watch_seconds": 840,
+            "completion_pct": 55.2,
+            "likes": 2
+          },
+          {
+            "rank": 4,
+            "video_id": 45,
+            "title": "Spider-Man: Into the Spider-Verse",
+            "category": "Superhero",
+            "views": 33,
+            "avg_watch_seconds": 1120,
+            "completion_pct": 38.7,
+            "likes": 1
+          },
+          {
+            "rank": 5,
+            "video_id": 72,
+            "title": "Kung Fu Panda",
+            "category": "Adventure",
+            "views": 29,
+            "avg_watch_seconds": 760,
+            "completion_pct": 47.5,
+            "likes": 1
+          },
+          {
+            "rank": 6,
+            "video_id": 19,
+            "title": "AI Cartoon: Cat Pilot",
+            "category": "AI generated",
+            "views": 26,
+            "avg_watch_seconds": 95,
+            "completion_pct": 81.0,
+            "likes": 1
+          }
+        ],
+        "weekly_revenue": {
+          "total": 0.0,
+          "weeks": [
+            {
+              "week_start": "2026-11-15",
+              "label": "Wk 1",
+              "ads": null,
+              "subscriptions": 0.0
+            },
+            {
+              "week_start": "2026-11-22",
+              "label": "Wk 2",
+              "ads": null,
+              "subscriptions": 0.0
+            },
+            {
+              "week_start": "2026-11-29",
+              "label": "Wk 3",
+              "ads": null,
+              "subscriptions": 0.0
+            },
+            {
+              "week_start": "2026-12-06",
+              "label": "Wk 4",
+              "ads": null,
+              "subscriptions": 0.0
+            }
+          ],
+          "totals": {
+            "ads": null,
+            "subscriptions": 0.0
+          },
+          "ads_tracked": false
+        }
+      },
+      "90d": {
+        "kpis": [
+          {
+            "label": "Total views",
+            "value": 1190,
+            "prev": 1047,
+            "unit": "count",
+            "change": 13.7,
+            "change_type": "pct",
+            "better": "up",
+            "tracked": true
+          },
+          {
+            "label": "Monthly active users",
+            "value": 5,
+            "prev": 3,
+            "unit": "count",
+            "change": 66.7,
+            "change_type": "pct",
+            "better": "up",
+            "tracked": true
+          },
+          {
+            "label": "Avg watch time",
+            "value": 412,
+            "prev": 386,
+            "unit": "seconds",
+            "change": 6.7,
+            "change_type": "pct",
+            "better": "up",
+            "tracked": true
+          },
+          {
+            "label": "New sign-ups",
+            "value": 4,
+            "prev": 3,
+            "unit": "count",
+            "change": 33.3,
+            "change_type": "pct",
+            "better": "up",
+            "tracked": true
+          },
+          {
+            "label": "Paid subscribers",
+            "value": 1,
+            "prev": 1,
+            "unit": "count",
+            "change": 0.0,
+            "change_type": "pct",
+            "better": "up",
+            "tracked": true
+          },
+          {
+            "label": "Revenue",
+            "value": 0.0,
+            "prev": 0.0,
+            "unit": "usd",
+            "change": null,
+            "change_type": "pct",
+            "better": "up",
+            "tracked": true
+          }
+        ],
+        "daily_views": {
+          "points": [
+            {
+              "date": "2026-09-14",
+              "views": 7
+            },
+            {
+              "date": "2026-09-15",
+              "views": 20
+            },
+            {
+              "date": "2026-09-16",
+              "views": 6
+            },
+            {
+              "date": "2026-09-17",
+              "views": 21
+            },
+            {
+              "date": "2026-09-18",
+              "views": 12
+            },
+            {
+              "date": "2026-09-19",
+              "views": 20
+            },
+            {
+              "date": "2026-09-20",
+              "views": 8
+            },
+            {
+              "date": "2026-09-21",
+              "views": 6
+            },
+            {
+              "date": "2026-09-22",
+              "views": 21
+            },
+            {
+              "date": "2026-09-23",
+              "views": 21
+            },
+            {
+              "date": "2026-09-24",
+              "views": 9
+            },
+            {
+              "date": "2026-09-25",
+              "views": 14
+            },
+            {
+              "date": "2026-09-26",
+              "views": 6
+            },
+            {
+              "date": "2026-09-27",
+              "views": 20
+            },
+            {
+              "date": "2026-09-28",
+              "views": 5
+            },
+            {
+              "date": "2026-09-29",
+              "views": 21
+            },
+            {
+              "date": "2026-09-30",
+              "views": 4
+            },
+            {
+              "date": "2026-10-01",
+              "views": 22
+            },
+            {
+              "date": "2026-10-02",
+              "views": 9
+            },
+            {
+              "date": "2026-10-03",
+              "views": 18
+            },
+            {
+              "date": "2026-10-04",
+              "views": 20
+            },
+            {
+              "date": "2026-10-05",
+              "views": 16
+            },
+            {
+              "date": "2026-10-06",
+              "views": 13
+            },
+            {
+              "date": "2026-10-07",
+              "views": 17
+            },
+            {
+              "date": "2026-10-08",
+              "views": 21
+            },
+            {
+              "date": "2026-10-09",
+              "views": 17
+            },
+            {
+              "date": "2026-10-10",
+              "views": 14
+            },
+            {
+              "date": "2026-10-11",
+              "views": 12
+            },
+            {
+              "date": "2026-10-12",
+              "views": 10
+            },
+            {
+              "date": "2026-10-13",
+              "views": 8
+            },
+            {
+              "date": "2026-10-14",
+              "views": 10
+            },
+            {
+              "date": "2026-10-15",
+              "views": 5
+            },
+            {
+              "date": "2026-10-16",
+              "views": 21
+            },
+            {
+              "date": "2026-10-17",
+              "views": 12
+            },
+            {
+              "date": "2026-10-18",
+              "views": 19
+            },
+            {
+              "date": "2026-10-19",
+              "views": 18
+            },
+            {
+              "date": "2026-10-20",
+              "views": 13
+            },
+            {
+              "date": "2026-10-21",
+              "views": 17
+            },
+            {
+              "date": "2026-10-22",
+              "views": 12
+            },
+            {
+              "date": "2026-10-23",
+              "views": 22
+            },
+            {
+              "date": "2026-10-24",
+              "views": 5
+            },
+            {
+              "date": "2026-10-25",
+              "views": 6
+            },
+            {
+              "date": "2026-10-26",
+              "views": 19
+            },
+            {
+              "date": "2026-10-27",
+              "views": 16
+            },
+            {
+              "date": "2026-10-28",
+              "views": 8
+            },
+            {
+              "date": "2026-10-29",
+              "views": 13
+            },
+            {
+              "date": "2026-10-30",
+              "views": 7
+            },
+            {
+              "date": "2026-10-31",
+              "views": 18
+            },
+            {
+              "date": "2026-11-01",
+              "views": 16
+            },
+            {
+              "date": "2026-11-02",
+              "views": 4
+            },
+            {
+              "date": "2026-11-03",
+              "views": 5
+            },
+            {
+              "date": "2026-11-04",
+              "views": 20
+            },
+            {
+              "date": "2026-11-05",
+              "views": 21
+            },
+            {
+              "date": "2026-11-06",
+              "views": 13
+            },
+            {
+              "date": "2026-11-07",
+              "views": 13
+            },
+            {
+              "date": "2026-11-08",
+              "views": 14
+            },
+            {
+              "date": "2026-11-09",
+              "views": 22
+            },
+            {
+              "date": "2026-11-10",
+              "views": 18
+            },
+            {
+              "date": "2026-11-11",
+              "views": 21
+            },
+            {
+              "date": "2026-11-12",
+              "views": 17
+            },
+            {
+              "date": "2026-11-13",
+              "views": 5
+            },
+            {
+              "date": "2026-11-14",
+              "views": 5
+            },
+            {
+              "date": "2026-11-15",
+              "views": 11
+            },
+            {
+              "date": "2026-11-16",
+              "views": 18
+            },
+            {
+              "date": "2026-11-17",
+              "views": 5
+            },
+            {
+              "date": "2026-11-18",
+              "views": 4
+            },
+            {
+              "date": "2026-11-19",
+              "views": 12
+            },
+            {
+              "date": "2026-11-20",
+              "views": 21
+            },
+            {
+              "date": "2026-11-21",
+              "views": 17
+            },
+            {
+              "date": "2026-11-22",
+              "views": 12
+            },
+            {
+              "date": "2026-11-23",
+              "views": 15
+            },
+            {
+              "date": "2026-11-24",
+              "views": 14
+            },
+            {
+              "date": "2026-11-25",
+              "views": 3
+            },
+            {
+              "date": "2026-11-26",
+              "views": 17
+            },
+            {
+              "date": "2026-11-27",
+              "views": 14
+            },
+            {
+              "date": "2026-11-28",
+              "views": 8
+            },
+            {
+              "date": "2026-11-29",
+              "views": 22
+            },
+            {
+              "date": "2026-11-30",
+              "views": 6
+            },
+            {
+              "date": "2026-12-01",
+              "views": 18
+            },
+            {
+              "date": "2026-12-02",
+              "views": 4
+            },
+            {
+              "date": "2026-12-03",
+              "views": 9
+            },
+            {
+              "date": "2026-12-04",
+              "views": 12
+            },
+            {
+              "date": "2026-12-05",
+              "views": 7
+            },
+            {
+              "date": "2026-12-06",
+              "views": 10
+            },
+            {
+              "date": "2026-12-07",
+              "views": 15
+            },
+            {
+              "date": "2026-12-08",
+              "views": 15
+            },
+            {
+              "date": "2026-12-09",
+              "views": 18
+            },
+            {
+              "date": "2026-12-10",
+              "views": 5
+            },
+            {
+              "date": "2026-12-11",
+              "views": 8
+            },
+            {
+              "date": "2026-12-12",
+              "views": 17
+            }
+          ],
+          "peak": 22,
+          "avg_per_day": 13.2
+        },
+        "users_by_plan": {
+          "total": 12,
+          "plans": [
+            {
+              "plan": "Free",
+              "users": 11,
+              "pct": 91.7
+            },
+            {
+              "plan": "Watch",
+              "users": 1,
+              "pct": 8.3
+            },
+            {
+              "plan": "Creator",
+              "users": 0,
+              "pct": 0.0
+            },
+            {
+              "plan": "Studio",
+              "users": 0,
+              "pct": 0.0
+            }
+          ]
+        },
+        "views_by_country": [
+          {
+            "country": "Pakistan",
+            "views": 737
+          },
+          {
+            "country": "United States",
+            "views": 119
+          },
+          {
+            "country": "Singapore",
+            "views": 95
+          },
+          {
+            "country": "Saudi Arabia",
+            "views": 71
+          },
+          {
+            "country": "Philippines",
+            "views": 59
+          },
+          {
+            "country": "Jordan",
+            "views": 35
+          }
+        ],
+        "funnel": [
+          {
+            "step": "Visited site or app",
+            "people": 18,
+            "pct": 100.0
+          },
+          {
+            "step": "Signed up",
+            "people": 3,
+            "pct": 16.7
+          },
+          {
+            "step": "Watched 1+ video",
+            "people": 2,
+            "pct": 11.1
+          },
+          {
+            "step": "Watched 5+ videos",
+            "people": 0,
+            "pct": 0.0
+          },
+          {
+            "step": "Bought a paid plan",
+            "people": 0,
+            "pct": 0.0
+          }
+        ],
+        "watch_time_by_device": [
+          {
+            "device": "Mobile app",
+            "pct": 46.0
+          },
+          {
+            "device": "Mobile web",
+            "pct": 31.0
+          },
+          {
+            "device": "Desktop",
+            "pct": 23.0
+          },
+          {
+            "device": "Smart TV",
+            "pct": 0.0
+          }
+        ],
+        "ai_generations_this_month": 3,
+        "top_videos": [
+          {
+            "rank": 1,
+            "video_id": 103,
+            "title": "How to Train Your Dragon (2010)",
+            "category": "Adventure",
+            "views": 48,
+            "avg_watch_seconds": 1310,
+            "completion_pct": 29.4,
+            "likes": 3
+          },
+          {
+            "rank": 2,
+            "video_id": 88,
+            "title": "Tom and Jerry: The Movie",
+            "category": "Comedy",
+            "views": 41,
+            "avg_watch_seconds": 980,
+            "completion_pct": 41.0,
+            "likes": 2
+          },
+          {
+            "rank": 3,
+            "video_id": 61,
+            "title": "Paw Patrol: Ready Race Rescue",
+            "category": "Kids",
+            "views": 37,
+            "avg_watch_seconds": 840,
+            "completion_pct": 55.2,
+            "likes": 2
+          },
+          {
+            "rank": 4,
+            "video_id": 45,
+            "title": "Spider-Man: Into the Spider-Verse",
+            "category": "Superhero",
+            "views": 33,
+            "avg_watch_seconds": 1120,
+            "completion_pct": 38.7,
+            "likes": 1
+          },
+          {
+            "rank": 5,
+            "video_id": 72,
+            "title": "Kung Fu Panda",
+            "category": "Adventure",
+            "views": 29,
+            "avg_watch_seconds": 760,
+            "completion_pct": 47.5,
+            "likes": 1
+          },
+          {
+            "rank": 6,
+            "video_id": 19,
+            "title": "AI Cartoon: Cat Pilot",
+            "category": "AI generated",
+            "views": 26,
+            "avg_watch_seconds": 95,
+            "completion_pct": 81.0,
+            "likes": 1
+          }
+        ],
+        "weekly_revenue": {
+          "total": 0.0,
+          "weeks": [
+            {
+              "week_start": "2026-11-15",
+              "label": "Wk 1",
+              "ads": null,
+              "subscriptions": 0.0
+            },
+            {
+              "week_start": "2026-11-22",
+              "label": "Wk 2",
+              "ads": null,
+              "subscriptions": 0.0
+            },
+            {
+              "week_start": "2026-11-29",
+              "label": "Wk 3",
+              "ads": null,
+              "subscriptions": 0.0
+            },
+            {
+              "week_start": "2026-12-06",
+              "label": "Wk 4",
+              "ads": null,
+              "subscriptions": 0.0
+            }
+          ],
+          "totals": {
+            "ads": null,
+            "subscriptions": 0.0
+          },
+          "ads_tracked": false
+        }
+      }
+    },
+    "users": {
+      "7d": {
+        "kpis": [
+          {
+            "label": "Daily active users",
+            "value": 3,
+            "prev": 2,
+            "unit": "count",
+            "change": 50.0,
+            "change_type": "pct",
+            "better": "up",
+            "tracked": true
+          },
+          {
+            "label": "Monthly active users",
+            "value": 5,
+            "prev": 3,
+            "unit": "count",
+            "change": 66.7,
+            "change_type": "pct",
+            "better": "up",
+            "tracked": true
+          },
+          {
+            "label": "New users",
+            "value": 4,
+            "prev": 3,
+            "unit": "count",
+            "change": 33.3,
+            "change_type": "pct",
+            "better": "up",
+            "tracked": true
+          },
+          {
+            "label": "Day-7 retention",
+            "value": 31.0,
+            "prev": 28.6,
+            "unit": "pct",
+            "change": 2.4,
+            "change_type": "pts",
+            "better": "up",
+            "tracked": true
+          },
+          {
+            "label": "Sessions per user",
+            "value": null,
+            "prev": null,
+            "unit": "ratio",
+            "change": null,
+            "change_type": "abs",
+            "better": "up",
+            "tracked": false
+          },
+          {
+            "label": "Churned users",
+            "value": 1,
+            "prev": 2,
+            "unit": "count",
+            "change": -50.0,
+            "change_type": "pct",
+            "better": "down",
+            "tracked": true
+          }
+        ],
+        "new_vs_returning": [
+          {
+            "date": "2026-12-06",
+            "new": 1,
+            "returning": 4
+          },
+          {
+            "date": "2026-12-07",
+            "new": 1,
+            "returning": 1
+          },
+          {
+            "date": "2026-12-08",
+            "new": 1,
+            "returning": 4
+          },
+          {
+            "date": "2026-12-09",
+            "new": 1,
+            "returning": 3
+          },
+          {
+            "date": "2026-12-10",
+            "new": 1,
+            "returning": 3
+          },
+          {
+            "date": "2026-12-11",
+            "new": 0,
+            "returning": 1
+          },
+          {
+            "date": "2026-12-12",
+            "new": 0,
+            "returning": 1
+          }
+        ],
+        "active_users_by_country": [
+          {
+            "country": "Pakistan",
+            "users": 7
+          },
+          {
+            "country": "United States",
+            "users": 1
+          },
+          {
+            "country": "Singapore",
+            "users": 1
+          },
+          {
+            "country": "Saudi Arabia",
+            "users": 1
+          },
+          {
+            "country": "Philippines",
+            "users": 1
+          },
+          {
+            "country": "Jordan",
+            "users": 1
+          }
+        ],
+        "retention": {
+          "max_weeks": 5,
+          "cohorts": [
+            {
+              "week_start": "2026-11-16",
+              "label": "Wk of 16 Nov",
+              "users": 3,
+              "weeks": [
+                100.0,
+                33.3,
+                33.3,
+                0.0,
+                null
+              ]
+            },
+            {
+              "week_start": "2026-11-23",
+              "label": "Wk of 23 Nov",
+              "users": 2,
+              "weeks": [
+                100.0,
+                50.0,
+                0.0,
+                null,
+                null
+              ]
+            },
+            {
+              "week_start": "2026-11-30",
+              "label": "Wk of 30 Nov",
+              "users": 4,
+              "weeks": [
+                100.0,
+                25.0,
+                null,
+                null,
+                null
+              ]
+            },
+            {
+              "week_start": "2026-12-07",
+              "label": "Wk of 7 Dec",
+              "users": 1,
+              "weeks": [
+                100.0,
+                null,
+                null,
+                null,
+                null
+              ]
+            }
+          ]
+        },
+        "when_users_watch": {
+          "timezone": "Asia/Karachi",
+          "hours": [
+            {
+              "hour": 0,
+              "active_users": 0
+            },
+            {
+              "hour": 1,
+              "active_users": 0
+            },
+            {
+              "hour": 2,
+              "active_users": 0
+            },
+            {
+              "hour": 3,
+              "active_users": 0
+            },
+            {
+              "hour": 4,
+              "active_users": 3
+            },
+            {
+              "hour": 5,
+              "active_users": 4
+            },
+            {
+              "hour": 6,
+              "active_users": 2
+            },
+            {
+              "hour": 7,
+              "active_users": 3
+            },
+            {
+              "hour": 8,
+              "active_users": 4
+            },
+            {
+              "hour": 9,
+              "active_users": 2
+            },
+            {
+              "hour": 10,
+              "active_users": 4
+            },
+            {
+              "hour": 11,
+              "active_users": 6
+            },
+            {
+              "hour": 12,
+              "active_users": 8
+            },
+            {
+              "hour": 13,
+              "active_users": 6
+            },
+            {
+              "hour": 14,
+              "active_users": 9
+            },
+            {
+              "hour": 15,
+              "active_users": 9
+            },
+            {
+              "hour": 16,
+              "active_users": 8
+            },
+            {
+              "hour": 17,
+              "active_users": 7
+            },
+            {
+              "hour": 18,
+              "active_users": 11
+            },
+            {
+              "hour": 19,
+              "active_users": 11
+            },
+            {
+              "hour": 20,
+              "active_users": 8
+            },
+            {
+              "hour": 21,
+              "active_users": 11
+            },
+            {
+              "hour": 22,
+              "active_users": 13
+            },
+            {
+              "hour": 23,
+              "active_users": 12
+            }
+          ]
+        },
+        "most_active_users": [
+          {
+            "user_id": 112,
+            "label": "U-112",
+            "country": "Pakistan",
+            "plan": "Watch",
+            "videos": 64,
+            "watch_seconds": 66000,
+            "last_seen": "2026-12-12T21:47:00+05:00"
+          },
+          {
+            "user_id": 97,
+            "label": "U-97",
+            "country": "Pakistan",
+            "plan": "Free",
+            "videos": 31,
+            "watch_seconds": 30120,
+            "last_seen": "2026-12-12T20:12:00+05:00"
+          },
+          {
+            "user_id": 103,
+            "label": "U-103",
+            "country": "Singapore",
+            "plan": "Free",
+            "videos": 18,
+            "watch_seconds": 15660,
+            "last_seen": "2026-12-11T18:30:00+05:00"
+          }
+        ]
+      },
+      "30d": {
+        "kpis": [
+          {
+            "label": "Daily active users",
+            "value": 3,
+            "prev": 2,
+            "unit": "count",
+            "change": 50.0,
+            "change_type": "pct",
+            "better": "up",
+            "tracked": true
+          },
+          {
+            "label": "Monthly active users",
+            "value": 5,
+            "prev": 3,
+            "unit": "count",
+            "change": 66.7,
+            "change_type": "pct",
+            "better": "up",
+            "tracked": true
+          },
+          {
+            "label": "New users",
+            "value": 4,
+            "prev": 3,
+            "unit": "count",
+            "change": 33.3,
+            "change_type": "pct",
+            "better": "up",
+            "tracked": true
+          },
+          {
+            "label": "Day-7 retention",
+            "value": 31.0,
+            "prev": 28.6,
+            "unit": "pct",
+            "change": 2.4,
+            "change_type": "pts",
+            "better": "up",
+            "tracked": true
+          },
+          {
+            "label": "Sessions per user",
+            "value": null,
+            "prev": null,
+            "unit": "ratio",
+            "change": null,
+            "change_type": "abs",
+            "better": "up",
+            "tracked": false
+          },
+          {
+            "label": "Churned users",
+            "value": 1,
+            "prev": 2,
+            "unit": "count",
+            "change": -50.0,
+            "change_type": "pct",
+            "better": "down",
+            "tracked": true
+          }
+        ],
+        "new_vs_returning": [
+          {
+            "date": "2026-11-13",
+            "new": 1,
+            "returning": 3
+          },
+          {
+            "date": "2026-11-14",
+            "new": 1,
+            "returning": 0
+          },
+          {
+            "date": "2026-11-15",
+            "new": 1,
+            "returning": 3
+          },
+          {
+            "date": "2026-11-16",
+            "new": 0,
+            "returning": 1
+          },
+          {
+            "date": "2026-11-17",
+            "new": 0,
+            "returning": 1
+          },
+          {
+            "date": "2026-11-18",
+            "new": 1,
+            "returning": 1
+          },
+          {
+            "date": "2026-11-19",
+            "new": 0,
+            "returning": 2
+          },
+          {
+            "date": "2026-11-20",
+            "new": 2,
+            "returning": 0
+          },
+          {
+            "date": "2026-11-21",
+            "new": 0,
+            "returning": 0
+          },
+          {
+            "date": "2026-11-22",
+            "new": 2,
+            "returning": 1
+          },
+          {
+            "date": "2026-11-23",
+            "new": 2,
+            "returning": 0
+          },
+          {
+            "date": "2026-11-24",
+            "new": 1,
+            "returning": 4
+          },
+          {
+            "date": "2026-11-25",
+            "new": 0,
+            "returning": 0
+          },
+          {
+            "date": "2026-11-26",
+            "new": 0,
+            "returning": 4
+          },
+          {
+            "date": "2026-11-27",
+            "new": 1,
+            "returning": 1
+          },
+          {
+            "date": "2026-11-28",
+            "new": 2,
+            "returning": 2
+          },
+          {
+            "date": "2026-11-29",
+            "new": 1,
+            "returning": 4
+          },
+          {
+            "date": "2026-11-30",
+            "new": 1,
+            "returning": 3
+          },
+          {
+            "date": "2026-12-01",
+            "new": 0,
+            "returning": 0
+          },
+          {
+            "date": "2026-12-02",
+            "new": 1,
+            "returning": 3
+          },
+          {
+            "date": "2026-12-03",
+            "new": 1,
+            "returning": 3
+          },
+          {
+            "date": "2026-12-04",
+            "new": 1,
+            "returning": 0
+          },
+          {
+            "date": "2026-12-05",
+            "new": 0,
+            "returning": 0
+          },
+          {
+            "date": "2026-12-06",
+            "new": 2,
+            "returning": 2
+          },
+          {
+            "date": "2026-12-07",
+            "new": 2,
+            "returning": 2
+          },
+          {
+            "date": "2026-12-08",
+            "new": 1,
+            "returning": 1
+          },
+          {
+            "date": "2026-12-09",
+            "new": 2,
+            "returning": 0
+          },
+          {
+            "date": "2026-12-10",
+            "new": 0,
+            "returning": 4
+          },
+          {
+            "date": "2026-12-11",
+            "new": 1,
+            "returning": 1
+          },
+          {
+            "date": "2026-12-12",
+            "new": 2,
+            "returning": 4
+          }
+        ],
+        "active_users_by_country": [
+          {
+            "country": "Pakistan",
+            "users": 7
+          },
+          {
+            "country": "United States",
+            "users": 1
+          },
+          {
+            "country": "Singapore",
+            "users": 1
+          },
+          {
+            "country": "Saudi Arabia",
+            "users": 1
+          },
+          {
+            "country": "Philippines",
+            "users": 1
+          },
+          {
+            "country": "Jordan",
+            "users": 1
+          }
+        ],
+        "retention": {
+          "max_weeks": 5,
+          "cohorts": [
+            {
+              "week_start": "2026-11-16",
+              "label": "Wk of 16 Nov",
+              "users": 3,
+              "weeks": [
+                100.0,
+                33.3,
+                33.3,
+                0.0,
+                null
+              ]
+            },
+            {
+              "week_start": "2026-11-23",
+              "label": "Wk of 23 Nov",
+              "users": 2,
+              "weeks": [
+                100.0,
+                50.0,
+                0.0,
+                null,
+                null
+              ]
+            },
+            {
+              "week_start": "2026-11-30",
+              "label": "Wk of 30 Nov",
+              "users": 4,
+              "weeks": [
+                100.0,
+                25.0,
+                null,
+                null,
+                null
+              ]
+            },
+            {
+              "week_start": "2026-12-07",
+              "label": "Wk of 7 Dec",
+              "users": 1,
+              "weeks": [
+                100.0,
+                null,
+                null,
+                null,
+                null
+              ]
+            }
+          ]
+        },
+        "when_users_watch": {
+          "timezone": "Asia/Karachi",
+          "hours": [
+            {
+              "hour": 0,
+              "active_users": 0
+            },
+            {
+              "hour": 1,
+              "active_users": 2
+            },
+            {
+              "hour": 2,
+              "active_users": 0
+            },
+            {
+              "hour": 3,
+              "active_users": 0
+            },
+            {
+              "hour": 4,
+              "active_users": 2
+            },
+            {
+              "hour": 5,
+              "active_users": 4
+            },
+            {
+              "hour": 6,
+              "active_users": 3
+            },
+            {
+              "hour": 7,
+              "active_users": 2
+            },
+            {
+              "hour": 8,
+              "active_users": 4
+            },
+            {
+              "hour": 9,
+              "active_users": 3
+            },
+            {
+              "hour": 10,
+              "active_users": 7
+            },
+            {
+              "hour": 11,
+              "active_users": 7
+            },
+            {
+              "hour": 12,
+              "active_users": 8
+            },
+            {
+              "hour": 13,
+              "active_users": 6
+            },
+            {
+              "hour": 14,
+              "active_users": 6
+            },
+            {
+              "hour": 15,
+              "active_users": 9
+            },
+            {
+              "hour": 16,
+              "active_users": 7
+            },
+            {
+              "hour": 17,
+              "active_users": 7
+            },
+            {
+              "hour": 18,
+              "active_users": 10
+            },
+            {
+              "hour": 19,
+              "active_users": 8
+            },
+            {
+              "hour": 20,
+              "active_users": 9
+            },
+            {
+              "hour": 21,
+              "active_users": 12
+            },
+            {
+              "hour": 22,
+              "active_users": 12
+            },
+            {
+              "hour": 23,
+              "active_users": 11
+            }
+          ]
+        },
+        "most_active_users": [
+          {
+            "user_id": 112,
+            "label": "U-112",
+            "country": "Pakistan",
+            "plan": "Watch",
+            "videos": 64,
+            "watch_seconds": 66000,
+            "last_seen": "2026-12-12T21:47:00+05:00"
+          },
+          {
+            "user_id": 97,
+            "label": "U-97",
+            "country": "Pakistan",
+            "plan": "Free",
+            "videos": 31,
+            "watch_seconds": 30120,
+            "last_seen": "2026-12-12T20:12:00+05:00"
+          },
+          {
+            "user_id": 103,
+            "label": "U-103",
+            "country": "Singapore",
+            "plan": "Free",
+            "videos": 18,
+            "watch_seconds": 15660,
+            "last_seen": "2026-12-11T18:30:00+05:00"
+          }
+        ]
+      },
+      "90d": {
+        "kpis": [
+          {
+            "label": "Daily active users",
+            "value": 3,
+            "prev": 2,
+            "unit": "count",
+            "change": 50.0,
+            "change_type": "pct",
+            "better": "up",
+            "tracked": true
+          },
+          {
+            "label": "Monthly active users",
+            "value": 5,
+            "prev": 3,
+            "unit": "count",
+            "change": 66.7,
+            "change_type": "pct",
+            "better": "up",
+            "tracked": true
+          },
+          {
+            "label": "New users",
+            "value": 4,
+            "prev": 3,
+            "unit": "count",
+            "change": 33.3,
+            "change_type": "pct",
+            "better": "up",
+            "tracked": true
+          },
+          {
+            "label": "Day-7 retention",
+            "value": 31.0,
+            "prev": 28.6,
+            "unit": "pct",
+            "change": 2.4,
+            "change_type": "pts",
+            "better": "up",
+            "tracked": true
+          },
+          {
+            "label": "Sessions per user",
+            "value": null,
+            "prev": null,
+            "unit": "ratio",
+            "change": null,
+            "change_type": "abs",
+            "better": "up",
+            "tracked": false
+          },
+          {
+            "label": "Churned users",
+            "value": 1,
+            "prev": 2,
+            "unit": "count",
+            "change": -50.0,
+            "change_type": "pct",
+            "better": "down",
+            "tracked": true
+          }
+        ],
+        "new_vs_returning": [
+          {
+            "date": "2026-09-14",
+            "new": 2,
+            "returning": 0
+          },
+          {
+            "date": "2026-09-15",
+            "new": 0,
+            "returning": 2
+          },
+          {
+            "date": "2026-09-16",
+            "new": 1,
+            "returning": 2
+          },
+          {
+            "date": "2026-09-17",
+            "new": 0,
+            "returning": 4
+          },
+          {
+            "date": "2026-09-18",
+            "new": 1,
+            "returning": 3
+          },
+          {
+            "date": "2026-09-19",
+            "new": 2,
+            "returning": 2
+          },
+          {
+            "date": "2026-09-20",
+            "new": 1,
+            "returning": 0
+          },
+          {
+            "date": "2026-09-21",
+            "new": 0,
+            "returning": 0
+          },
+          {
+            "date": "2026-09-22",
+            "new": 0,
+            "returning": 3
+          },
+          {
+            "date": "2026-09-23",
+            "new": 0,
+            "returning": 2
+          },
+          {
+            "date": "2026-09-24",
+            "new": 0,
+            "returning": 3
+          },
+          {
+            "date": "2026-09-25",
+            "new": 2,
+            "returning": 4
+          },
+          {
+            "date": "2026-09-26",
+            "new": 0,
+            "returning": 3
+          },
+          {
+            "date": "2026-09-27",
+            "new": 2,
+            "returning": 2
+          },
+          {
+            "date": "2026-09-28",
+            "new": 2,
+            "returning": 0
+          },
+          {
+            "date": "2026-09-29",
+            "new": 2,
+            "returning": 0
+          },
+          {
+            "date": "2026-09-30",
+            "new": 1,
+            "returning": 1
+          },
+          {
+            "date": "2026-10-01",
+            "new": 1,
+            "returning": 1
+          },
+          {
+            "date": "2026-10-02",
+            "new": 1,
+            "returning": 2
+          },
+          {
+            "date": "2026-10-03",
+            "new": 0,
+            "returning": 3
+          },
+          {
+            "date": "2026-10-04",
+            "new": 1,
+            "returning": 3
+          },
+          {
+            "date": "2026-10-05",
+            "new": 2,
+            "returning": 0
+          },
+          {
+            "date": "2026-10-06",
+            "new": 2,
+            "returning": 1
+          },
+          {
+            "date": "2026-10-07",
+            "new": 0,
+            "returning": 1
+          },
+          {
+            "date": "2026-10-08",
+            "new": 0,
+            "returning": 1
+          },
+          {
+            "date": "2026-10-09",
+            "new": 2,
+            "returning": 3
+          },
+          {
+            "date": "2026-10-10",
+            "new": 2,
+            "returning": 1
+          },
+          {
+            "date": "2026-10-11",
+            "new": 2,
+            "returning": 4
+          },
+          {
+            "date": "2026-10-12",
+            "new": 1,
+            "returning": 2
+          },
+          {
+            "date": "2026-10-13",
+            "new": 0,
+            "returning": 4
+          },
+          {
+            "date": "2026-10-14",
+            "new": 2,
+            "returning": 1
+          },
+          {
+            "date": "2026-10-15",
+            "new": 0,
+            "returning": 0
+          },
+          {
+            "date": "2026-10-16",
+            "new": 2,
+            "returning": 0
+          },
+          {
+            "date": "2026-10-17",
+            "new": 2,
+            "returning": 1
+          },
+          {
+            "date": "2026-10-18",
+            "new": 1,
+            "returning": 1
+          },
+          {
+            "date": "2026-10-19",
+            "new": 0,
+            "returning": 0
+          },
+          {
+            "date": "2026-10-20",
+            "new": 1,
+            "returning": 1
+          },
+          {
+            "date": "2026-10-21",
+            "new": 1,
+            "returning": 4
+          },
+          {
+            "date": "2026-10-22",
+            "new": 0,
+            "returning": 4
+          },
+          {
+            "date": "2026-10-23",
+            "new": 1,
+            "returning": 2
+          },
+          {
+            "date": "2026-10-24",
+            "new": 2,
+            "returning": 3
+          },
+          {
+            "date": "2026-10-25",
+            "new": 0,
+            "returning": 0
+          },
+          {
+            "date": "2026-10-26",
+            "new": 2,
+            "returning": 2
+          },
+          {
+            "date": "2026-10-27",
+            "new": 1,
+            "returning": 4
+          },
+          {
+            "date": "2026-10-28",
+            "new": 2,
+            "returning": 3
+          },
+          {
+            "date": "2026-10-29",
+            "new": 2,
+            "returning": 1
+          },
+          {
+            "date": "2026-10-30",
+            "new": 2,
+            "returning": 1
+          },
+          {
+            "date": "2026-10-31",
+            "new": 2,
+            "returning": 4
+          },
+          {
+            "date": "2026-11-01",
+            "new": 0,
+            "returning": 3
+          },
+          {
+            "date": "2026-11-02",
+            "new": 0,
+            "returning": 4
+          },
+          {
+            "date": "2026-11-03",
+            "new": 0,
+            "returning": 1
+          },
+          {
+            "date": "2026-11-04",
+            "new": 0,
+            "returning": 1
+          },
+          {
+            "date": "2026-11-05",
+            "new": 1,
+            "returning": 4
+          },
+          {
+            "date": "2026-11-06",
+            "new": 2,
+            "returning": 0
+          },
+          {
+            "date": "2026-11-07",
+            "new": 2,
+            "returning": 0
+          },
+          {
+            "date": "2026-11-08",
+            "new": 1,
+            "returning": 4
+          },
+          {
+            "date": "2026-11-09",
+            "new": 2,
+            "returning": 4
+          },
+          {
+            "date": "2026-11-10",
+            "new": 1,
+            "returning": 0
+          },
+          {
+            "date": "2026-11-11",
+            "new": 2,
+            "returning": 0
+          },
+          {
+            "date": "2026-11-12",
+            "new": 0,
+            "returning": 1
+          },
+          {
+            "date": "2026-11-13",
+            "new": 1,
+            "returning": 0
+          },
+          {
+            "date": "2026-11-14",
+            "new": 0,
+            "returning": 4
+          },
+          {
+            "date": "2026-11-15",
+            "new": 1,
+            "returning": 4
+          },
+          {
+            "date": "2026-11-16",
+            "new": 0,
+            "returning": 0
+          },
+          {
+            "date": "2026-11-17",
+            "new": 1,
+            "returning": 2
+          },
+          {
+            "date": "2026-11-18",
+            "new": 2,
+            "returning": 4
+          },
+          {
+            "date": "2026-11-19",
+            "new": 2,
+            "returning": 4
+          },
+          {
+            "date": "2026-11-20",
+            "new": 0,
+            "returning": 2
+          },
+          {
+            "date": "2026-11-21",
+            "new": 1,
+            "returning": 4
+          },
+          {
+            "date": "2026-11-22",
+            "new": 2,
+            "returning": 3
+          },
+          {
+            "date": "2026-11-23",
+            "new": 2,
+            "returning": 1
+          },
+          {
+            "date": "2026-11-24",
+            "new": 2,
+            "returning": 4
+          },
+          {
+            "date": "2026-11-25",
+            "new": 1,
+            "returning": 4
+          },
+          {
+            "date": "2026-11-26",
+            "new": 0,
+            "returning": 3
+          },
+          {
+            "date": "2026-11-27",
+            "new": 0,
+            "returning": 3
+          },
+          {
+            "date": "2026-11-28",
+            "new": 0,
+            "returning": 3
+          },
+          {
+            "date": "2026-11-29",
+            "new": 1,
+            "returning": 2
+          },
+          {
+            "date": "2026-11-30",
+            "new": 0,
+            "returning": 1
+          },
+          {
+            "date": "2026-12-01",
+            "new": 1,
+            "returning": 0
+          },
+          {
+            "date": "2026-12-02",
+            "new": 0,
+            "returning": 2
+          },
+          {
+            "date": "2026-12-03",
+            "new": 0,
+            "returning": 1
+          },
+          {
+            "date": "2026-12-04",
+            "new": 2,
+            "returning": 2
+          },
+          {
+            "date": "2026-12-05",
+            "new": 0,
+            "returning": 2
+          },
+          {
+            "date": "2026-12-06",
+            "new": 0,
+            "returning": 3
+          },
+          {
+            "date": "2026-12-07",
+            "new": 0,
+            "returning": 0
+          },
+          {
+            "date": "2026-12-08",
+            "new": 1,
+            "returning": 3
+          },
+          {
+            "date": "2026-12-09",
+            "new": 0,
+            "returning": 1
+          },
+          {
+            "date": "2026-12-10",
+            "new": 0,
+            "returning": 3
+          },
+          {
+            "date": "2026-12-11",
+            "new": 2,
+            "returning": 3
+          },
+          {
+            "date": "2026-12-12",
+            "new": 1,
+            "returning": 3
+          }
+        ],
+        "active_users_by_country": [
+          {
+            "country": "Pakistan",
+            "users": 7
+          },
+          {
+            "country": "United States",
+            "users": 1
+          },
+          {
+            "country": "Singapore",
+            "users": 1
+          },
+          {
+            "country": "Saudi Arabia",
+            "users": 1
+          },
+          {
+            "country": "Philippines",
+            "users": 1
+          },
+          {
+            "country": "Jordan",
+            "users": 1
+          }
+        ],
+        "retention": {
+          "max_weeks": 5,
+          "cohorts": [
+            {
+              "week_start": "2026-11-16",
+              "label": "Wk of 16 Nov",
+              "users": 3,
+              "weeks": [
+                100.0,
+                33.3,
+                33.3,
+                0.0,
+                null
+              ]
+            },
+            {
+              "week_start": "2026-11-23",
+              "label": "Wk of 23 Nov",
+              "users": 2,
+              "weeks": [
+                100.0,
+                50.0,
+                0.0,
+                null,
+                null
+              ]
+            },
+            {
+              "week_start": "2026-11-30",
+              "label": "Wk of 30 Nov",
+              "users": 4,
+              "weeks": [
+                100.0,
+                25.0,
+                null,
+                null,
+                null
+              ]
+            },
+            {
+              "week_start": "2026-12-07",
+              "label": "Wk of 7 Dec",
+              "users": 1,
+              "weeks": [
+                100.0,
+                null,
+                null,
+                null,
+                null
+              ]
+            }
+          ]
+        },
+        "when_users_watch": {
+          "timezone": "Asia/Karachi",
+          "hours": [
+            {
+              "hour": 0,
+              "active_users": 0
+            },
+            {
+              "hour": 1,
+              "active_users": 0
+            },
+            {
+              "hour": 2,
+              "active_users": 0
+            },
+            {
+              "hour": 3,
+              "active_users": 0
+            },
+            {
+              "hour": 4,
+              "active_users": 2
+            },
+            {
+              "hour": 5,
+              "active_users": 0
+            },
+            {
+              "hour": 6,
+              "active_users": 3
+            },
+            {
+              "hour": 7,
+              "active_users": 5
+            },
+            {
+              "hour": 8,
+              "active_users": 5
+            },
+            {
+              "hour": 9,
+              "active_users": 5
+            },
+            {
+              "hour": 10,
+              "active_users": 3
+            },
+            {
+              "hour": 11,
+              "active_users": 6
+            },
+            {
+              "hour": 12,
+              "active_users": 6
+            },
+            {
+              "hour": 13,
+              "active_users": 8
+            },
+            {
+              "hour": 14,
+              "active_users": 9
+            },
+            {
+              "hour": 15,
+              "active_users": 7
+            },
+            {
+              "hour": 16,
+              "active_users": 10
+            },
+            {
+              "hour": 17,
+              "active_users": 6
+            },
+            {
+              "hour": 18,
+              "active_users": 7
+            },
+            {
+              "hour": 19,
+              "active_users": 8
+            },
+            {
+              "hour": 20,
+              "active_users": 8
+            },
+            {
+              "hour": 21,
+              "active_users": 8
+            },
+            {
+              "hour": 22,
+              "active_users": 11
+            },
+            {
+              "hour": 23,
+              "active_users": 11
+            }
+          ]
+        },
+        "most_active_users": [
+          {
+            "user_id": 112,
+            "label": "U-112",
+            "country": "Pakistan",
+            "plan": "Watch",
+            "videos": 64,
+            "watch_seconds": 66000,
+            "last_seen": "2026-12-12T21:47:00+05:00"
+          },
+          {
+            "user_id": 97,
+            "label": "U-97",
+            "country": "Pakistan",
+            "plan": "Free",
+            "videos": 31,
+            "watch_seconds": 30120,
+            "last_seen": "2026-12-12T20:12:00+05:00"
+          },
+          {
+            "user_id": 103,
+            "label": "U-103",
+            "country": "Singapore",
+            "plan": "Free",
+            "videos": 18,
+            "watch_seconds": 15660,
+            "last_seen": "2026-12-11T18:30:00+05:00"
+          }
+        ]
+      }
+    },
+    "user_360": {
+      "default_user_id": 112,
+      "users": {
+        "112": {
+          "profile": {
+            "user_id": 112,
+            "label": "U-112",
+            "name": null,
+            "initials": "U1",
+            "country": "Pakistan",
+            "device": "Android app",
+            "joined": "2026-09-12",
+            "last_seen": "2026-12-12T21:47:00+05:00",
+            "plan": "Watch",
+            "status": "Active"
+          },
+          "stats": {
+            "sessions": null,
+            "videos_watched": 64,
+            "watch_seconds": 66000,
+            "likes": 4,
+            "searches": null,
+            "ai_generations": 2
+          },
+          "timeline_types": {
+            "session_started": "grey",
+            "session_ended": "grey",
+            "completed": "green",
+            "liked": "red",
+            "played": "blue",
+            "searched": "amber",
+            "stopped_early": "pink",
+            "login": "grey",
+            "ai_generation": "purple",
+            "payment": "green",
+            "watchlist": "blue"
+          },
+          "timeline_tracked": {
+            "sessions": false,
+            "searches": false,
+            "play_source": false
+          },
+          "timeline": [
+            {
+              "ts": "2026-12-12T21:31:00+05:00",
+              "type": "completed",
+              "title": "Completed video",
+              "detail": "Kung Fu Panda · Adventure · watched 100%"
+            },
+            {
+              "ts": "2026-12-12T21:20:00+05:00",
+              "type": "liked",
+              "title": "Liked",
+              "detail": "Kung Fu Panda"
+            },
+            {
+              "ts": "2026-12-12T21:18:00+05:00",
+              "type": "played",
+              "title": "Played",
+              "detail": "Kung Fu Panda",
+              "source": null
+            },
+            {
+              "ts": "2026-12-12T21:05:00+05:00",
+              "type": "stopped_early",
+              "title": "Stopped early",
+              "detail": "Tom and Jerry: The Movie · Comedy · left at 35%"
+            },
+            {
+              "ts": "2026-12-12T21:00:00+05:00",
+              "type": "login",
+              "title": "Logged in",
+              "detail": "google · Android app"
+            },
+            {
+              "ts": "2026-12-11T19:40:00+05:00",
+              "type": "ai_generation",
+              "title": "AI generation",
+              "detail": "Prompt \"cat pilot\" · 2d_cartoon · success · 3.2 min"
+            },
+            {
+              "ts": "2026-12-11T19:32:00+05:00",
+              "type": "payment",
+              "title": "Upgraded plan",
+              "detail": "Free → Watch · $1.50 · Safepay (sandbox)"
+            }
+          ],
+          "favourite_categories": [
+            {
+              "category": "Kids",
+              "pct": 38.0
+            },
+            {
+              "category": "Comedy",
+              "pct": 24.0
+            },
+            {
+              "category": "Adventure",
+              "pct": 19.0
+            },
+            {
+              "category": "Animals",
+              "pct": 12.0
+            },
+            {
+              "category": "Superhero",
+              "pct": 7.0
+            }
+          ],
+          "recommended": [],
+          "recommended_example": [
+            {
+              "video_id": 61,
+              "title": "Paw Patrol: Ready Race Rescue",
+              "category": "Kids",
+              "match_pct": 96
+            }
+          ],
+          "recommended_tracked": false,
+          "sessions": [],
+          "sessions_example": [
+            {
+              "date": "2026-12-12",
+              "start": "21:00",
+              "duration_min": 47,
+              "device": "Android app",
+              "videos": 2,
+              "watch_min": 39,
+              "came_from": "Opened app"
+            }
+          ],
+          "sessions_tracked": false
+        }
+      }
+    },
+    "content": {
+      "7d": {
+        "kpis": [
+          {
+            "label": "Videos live",
+            "value": 27,
+            "prev": 24,
+            "unit": "count",
+            "change": 3,
+            "change_type": "abs",
+            "better": "up",
+            "tracked": true
+          },
+          {
+            "label": "New uploads",
+            "value": 3,
+            "prev": 2,
+            "unit": "count",
+            "change": 50.0,
+            "change_type": "pct",
+            "better": "up",
+            "tracked": true
+          },
+          {
+            "label": "Avg completion",
+            "value": 44.0,
+            "prev": 41.0,
+            "unit": "pct",
+            "change": 3.0,
+            "change_type": "pts",
+            "better": "up",
+            "tracked": true
+          },
+          {
+            "label": "Likes",
+            "value": 12,
+            "prev": 9,
+            "unit": "count",
+            "change": 33.3,
+            "change_type": "pct",
+            "better": "up",
+            "tracked": true
+          },
+          {
+            "label": "Comments",
+            "value": 0,
+            "prev": 0,
+            "unit": "count",
+            "change": null,
+            "change_type": "pct",
+            "better": "up",
+            "tracked": true
+          },
+          {
+            "label": "Shares",
+            "value": null,
+            "prev": null,
+            "unit": "count",
+            "change": null,
+            "change_type": null,
+            "better": "up",
+            "tracked": false
+          }
+        ],
+        "views_by_category": [
+          {
+            "category": "Kids",
+            "views": 402
+          },
+          {
+            "category": "Comedy",
+            "views": 318
+          },
+          {
+            "category": "Adventure",
+            "views": 265
+          },
+          {
+            "category": "Superhero",
+            "views": 211
+          },
+          {
+            "category": "Animals",
+            "views": 148
+          },
+          {
+            "category": "AI generated",
+            "views": 126
+          }
+        ],
+        "drop_off": [
+          {
+            "point_pct": 0,
+            "still_watching_pct": 100.0
+          },
+          {
+            "point_pct": 10,
+            "still_watching_pct": 94.0
+          },
+          {
+            "point_pct": 20,
+            "still_watching_pct": 88.0
+          },
+          {
+            "point_pct": 30,
+            "still_watching_pct": 82.0
+          },
+          {
+            "point_pct": 40,
+            "still_watching_pct": 76.0
+          },
+          {
+            "point_pct": 50,
+            "still_watching_pct": 70.0
+          },
+          {
+            "point_pct": 60,
+            "still_watching_pct": 64.0
+          },
+          {
+            "point_pct": 70,
+            "still_watching_pct": 58.0
+          },
+          {
+            "point_pct": 80,
+            "still_watching_pct": 52.0
+          },
+          {
+            "point_pct": 90,
+            "still_watching_pct": 46.0
+          },
+          {
+            "point_pct": 100,
+            "still_watching_pct": 40.0
+          }
+        ],
+        "video_performance": [
+          {
+            "video_id": 103,
+            "title": "How to Train Your Dragon (2010)",
+            "category": "Adventure",
+            "uploaded": "2026-11-02",
+            "views": 48,
+            "likes": 3,
+            "comments": 0,
+            "completion_pct": 29.4,
+            "like_rate_pct": 6.3
+          },
+          {
+            "video_id": 88,
+            "title": "Tom and Jerry: The Movie",
+            "category": "Comedy",
+            "uploaded": "2026-10-28",
+            "views": 41,
+            "likes": 2,
+            "comments": 0,
+            "completion_pct": 41.0,
+            "like_rate_pct": 4.9
+          },
+          {
+            "video_id": 61,
+            "title": "Paw Patrol: Ready Race Rescue",
+            "category": "Kids",
+            "uploaded": "2026-11-05",
+            "views": 37,
+            "likes": 2,
+            "comments": 0,
+            "completion_pct": 55.2,
+            "like_rate_pct": 5.4
+          }
+        ],
+        "needs_attention": [
+          {
+            "video_id": 103,
+            "title": "How to Train Your Dragon (2010)",
+            "reason": "29% completion",
+            "kind": "low_completion"
+          },
+          {
+            "video_id": 14,
+            "title": "Old Cartoon Classic",
+            "reason": "No views in 7 days",
+            "kind": "no_views"
+          }
+        ],
+        "needs_attention_kinds_tracked": {
+          "low_completion": true,
+          "no_views": true,
+          "buffering": false,
+          "reports": false
+        },
+        "uploads_by_admin": [],
+        "uploads_by_admin_tracked": false
+      },
+      "30d": {
+        "kpis": [
+          {
+            "label": "Videos live",
+            "value": 27,
+            "prev": 24,
+            "unit": "count",
+            "change": 3,
+            "change_type": "abs",
+            "better": "up",
+            "tracked": true
+          },
+          {
+            "label": "New uploads",
+            "value": 3,
+            "prev": 2,
+            "unit": "count",
+            "change": 50.0,
+            "change_type": "pct",
+            "better": "up",
+            "tracked": true
+          },
+          {
+            "label": "Avg completion",
+            "value": 44.0,
+            "prev": 41.0,
+            "unit": "pct",
+            "change": 3.0,
+            "change_type": "pts",
+            "better": "up",
+            "tracked": true
+          },
+          {
+            "label": "Likes",
+            "value": 12,
+            "prev": 9,
+            "unit": "count",
+            "change": 33.3,
+            "change_type": "pct",
+            "better": "up",
+            "tracked": true
+          },
+          {
+            "label": "Comments",
+            "value": 0,
+            "prev": 0,
+            "unit": "count",
+            "change": null,
+            "change_type": "pct",
+            "better": "up",
+            "tracked": true
+          },
+          {
+            "label": "Shares",
+            "value": null,
+            "prev": null,
+            "unit": "count",
+            "change": null,
+            "change_type": null,
+            "better": "up",
+            "tracked": false
+          }
+        ],
+        "views_by_category": [
+          {
+            "category": "Kids",
+            "views": 402
+          },
+          {
+            "category": "Comedy",
+            "views": 318
+          },
+          {
+            "category": "Adventure",
+            "views": 265
+          },
+          {
+            "category": "Superhero",
+            "views": 211
+          },
+          {
+            "category": "Animals",
+            "views": 148
+          },
+          {
+            "category": "AI generated",
+            "views": 126
+          }
+        ],
+        "drop_off": [
+          {
+            "point_pct": 0,
+            "still_watching_pct": 100.0
+          },
+          {
+            "point_pct": 10,
+            "still_watching_pct": 94.0
+          },
+          {
+            "point_pct": 20,
+            "still_watching_pct": 88.0
+          },
+          {
+            "point_pct": 30,
+            "still_watching_pct": 82.0
+          },
+          {
+            "point_pct": 40,
+            "still_watching_pct": 76.0
+          },
+          {
+            "point_pct": 50,
+            "still_watching_pct": 70.0
+          },
+          {
+            "point_pct": 60,
+            "still_watching_pct": 64.0
+          },
+          {
+            "point_pct": 70,
+            "still_watching_pct": 58.0
+          },
+          {
+            "point_pct": 80,
+            "still_watching_pct": 52.0
+          },
+          {
+            "point_pct": 90,
+            "still_watching_pct": 46.0
+          },
+          {
+            "point_pct": 100,
+            "still_watching_pct": 40.0
+          }
+        ],
+        "video_performance": [
+          {
+            "video_id": 103,
+            "title": "How to Train Your Dragon (2010)",
+            "category": "Adventure",
+            "uploaded": "2026-11-02",
+            "views": 48,
+            "likes": 3,
+            "comments": 0,
+            "completion_pct": 29.4,
+            "like_rate_pct": 6.3
+          },
+          {
+            "video_id": 88,
+            "title": "Tom and Jerry: The Movie",
+            "category": "Comedy",
+            "uploaded": "2026-10-28",
+            "views": 41,
+            "likes": 2,
+            "comments": 0,
+            "completion_pct": 41.0,
+            "like_rate_pct": 4.9
+          },
+          {
+            "video_id": 61,
+            "title": "Paw Patrol: Ready Race Rescue",
+            "category": "Kids",
+            "uploaded": "2026-11-05",
+            "views": 37,
+            "likes": 2,
+            "comments": 0,
+            "completion_pct": 55.2,
+            "like_rate_pct": 5.4
+          }
+        ],
+        "needs_attention": [
+          {
+            "video_id": 103,
+            "title": "How to Train Your Dragon (2010)",
+            "reason": "29% completion",
+            "kind": "low_completion"
+          },
+          {
+            "video_id": 14,
+            "title": "Old Cartoon Classic",
+            "reason": "No views in 7 days",
+            "kind": "no_views"
+          }
+        ],
+        "needs_attention_kinds_tracked": {
+          "low_completion": true,
+          "no_views": true,
+          "buffering": false,
+          "reports": false
+        },
+        "uploads_by_admin": [],
+        "uploads_by_admin_tracked": false
+      },
+      "90d": {
+        "kpis": [
+          {
+            "label": "Videos live",
+            "value": 27,
+            "prev": 24,
+            "unit": "count",
+            "change": 3,
+            "change_type": "abs",
+            "better": "up",
+            "tracked": true
+          },
+          {
+            "label": "New uploads",
+            "value": 3,
+            "prev": 2,
+            "unit": "count",
+            "change": 50.0,
+            "change_type": "pct",
+            "better": "up",
+            "tracked": true
+          },
+          {
+            "label": "Avg completion",
+            "value": 44.0,
+            "prev": 41.0,
+            "unit": "pct",
+            "change": 3.0,
+            "change_type": "pts",
+            "better": "up",
+            "tracked": true
+          },
+          {
+            "label": "Likes",
+            "value": 12,
+            "prev": 9,
+            "unit": "count",
+            "change": 33.3,
+            "change_type": "pct",
+            "better": "up",
+            "tracked": true
+          },
+          {
+            "label": "Comments",
+            "value": 0,
+            "prev": 0,
+            "unit": "count",
+            "change": null,
+            "change_type": "pct",
+            "better": "up",
+            "tracked": true
+          },
+          {
+            "label": "Shares",
+            "value": null,
+            "prev": null,
+            "unit": "count",
+            "change": null,
+            "change_type": null,
+            "better": "up",
+            "tracked": false
+          }
+        ],
+        "views_by_category": [
+          {
+            "category": "Kids",
+            "views": 402
+          },
+          {
+            "category": "Comedy",
+            "views": 318
+          },
+          {
+            "category": "Adventure",
+            "views": 265
+          },
+          {
+            "category": "Superhero",
+            "views": 211
+          },
+          {
+            "category": "Animals",
+            "views": 148
+          },
+          {
+            "category": "AI generated",
+            "views": 126
+          }
+        ],
+        "drop_off": [
+          {
+            "point_pct": 0,
+            "still_watching_pct": 100.0
+          },
+          {
+            "point_pct": 10,
+            "still_watching_pct": 94.0
+          },
+          {
+            "point_pct": 20,
+            "still_watching_pct": 88.0
+          },
+          {
+            "point_pct": 30,
+            "still_watching_pct": 82.0
+          },
+          {
+            "point_pct": 40,
+            "still_watching_pct": 76.0
+          },
+          {
+            "point_pct": 50,
+            "still_watching_pct": 70.0
+          },
+          {
+            "point_pct": 60,
+            "still_watching_pct": 64.0
+          },
+          {
+            "point_pct": 70,
+            "still_watching_pct": 58.0
+          },
+          {
+            "point_pct": 80,
+            "still_watching_pct": 52.0
+          },
+          {
+            "point_pct": 90,
+            "still_watching_pct": 46.0
+          },
+          {
+            "point_pct": 100,
+            "still_watching_pct": 40.0
+          }
+        ],
+        "video_performance": [
+          {
+            "video_id": 103,
+            "title": "How to Train Your Dragon (2010)",
+            "category": "Adventure",
+            "uploaded": "2026-11-02",
+            "views": 48,
+            "likes": 3,
+            "comments": 0,
+            "completion_pct": 29.4,
+            "like_rate_pct": 6.3
+          },
+          {
+            "video_id": 88,
+            "title": "Tom and Jerry: The Movie",
+            "category": "Comedy",
+            "uploaded": "2026-10-28",
+            "views": 41,
+            "likes": 2,
+            "comments": 0,
+            "completion_pct": 41.0,
+            "like_rate_pct": 4.9
+          },
+          {
+            "video_id": 61,
+            "title": "Paw Patrol: Ready Race Rescue",
+            "category": "Kids",
+            "uploaded": "2026-11-05",
+            "views": 37,
+            "likes": 2,
+            "comments": 0,
+            "completion_pct": 55.2,
+            "like_rate_pct": 5.4
+          }
+        ],
+        "needs_attention": [
+          {
+            "video_id": 103,
+            "title": "How to Train Your Dragon (2010)",
+            "reason": "29% completion",
+            "kind": "low_completion"
+          },
+          {
+            "video_id": 14,
+            "title": "Old Cartoon Classic",
+            "reason": "No views in 7 days",
+            "kind": "no_views"
+          }
+        ],
+        "needs_attention_kinds_tracked": {
+          "low_completion": true,
+          "no_views": true,
+          "buffering": false,
+          "reports": false
+        },
+        "uploads_by_admin": [],
+        "uploads_by_admin_tracked": false
+      }
+    },
+    "revenue": {
+      "7d": {
+        "kpis": [
+          {
+            "label": "Total revenue",
+            "value": 0.0,
+            "prev": 0.0,
+            "unit": "usd",
+            "change": null,
+            "change_type": "pct",
+            "better": "up",
+            "tracked": true
+          },
+          {
+            "label": "Ads revenue",
+            "value": null,
+            "prev": null,
+            "unit": "usd",
+            "change": null,
+            "change_type": null,
+            "better": "up",
+            "tracked": false
+          },
+          {
+            "label": "Plan revenue (MRR)",
+            "value": 0.0,
+            "prev": 0.0,
+            "unit": "usd",
+            "change": null,
+            "change_type": "pct",
+            "better": "up",
+            "tracked": true
+          },
+          {
+            "label": "Revenue per user",
+            "value": 0.0,
+            "prev": 0.0,
+            "unit": "usd",
+            "change": null,
+            "change_type": "pct",
+            "better": "up",
+            "tracked": true
+          },
+          {
+            "label": "Free → paid",
+            "value": 0.0,
+            "prev": 0.0,
+            "unit": "pct",
+            "change": 0.0,
+            "change_type": "pts",
+            "better": "up",
+            "tracked": true
+          },
+          {
+            "label": "Cancelled plans",
+            "value": 0,
+            "prev": 0,
+            "unit": "count",
+            "change": null,
+            "change_type": "pct",
+            "better": "down",
+            "tracked": true
+          }
+        ],
+        "daily_revenue": {
+          "points": [
+            {
+              "date": "2026-12-06",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-12-07",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-12-08",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-12-09",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-12-10",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-12-11",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-12-12",
+              "ads": null,
+              "plans": 0.0
+            }
+          ],
+          "ads_tracked": false
+        },
+        "plan_revenue": [
+          {
+            "plan": "Watch",
+            "users": 1,
+            "revenue": 0.0
+          },
+          {
+            "plan": "Creator",
+            "users": 0,
+            "revenue": 0.0
+          },
+          {
+            "plan": "Studio",
+            "users": 0,
+            "revenue": 0.0
+          }
+        ],
+        "ad_rpm_by_country": [],
+        "ad_rpm_tracked": false,
+        "revenue_by_country": [
+          {
+            "country": "Pakistan",
+            "revenue": 0.0
+          }
+        ],
+        "recent_payments": [
+          {
+            "date": "2026-12-05",
+            "user_id": 112,
+            "label": "U-112",
+            "plan": "Watch",
+            "amount": 1.5,
+            "method": "Safepay",
+            "env": "sandbox",
+            "status": "Pending"
+          },
+          {
+            "date": "2026-12-04",
+            "user_id": 97,
+            "label": "U-97",
+            "plan": "Creator",
+            "amount": 4.99,
+            "method": "Safepay",
+            "env": "sandbox",
+            "status": "Failed"
+          }
+        ]
+      },
+      "30d": {
+        "kpis": [
+          {
+            "label": "Total revenue",
+            "value": 0.0,
+            "prev": 0.0,
+            "unit": "usd",
+            "change": null,
+            "change_type": "pct",
+            "better": "up",
+            "tracked": true
+          },
+          {
+            "label": "Ads revenue",
+            "value": null,
+            "prev": null,
+            "unit": "usd",
+            "change": null,
+            "change_type": null,
+            "better": "up",
+            "tracked": false
+          },
+          {
+            "label": "Plan revenue (MRR)",
+            "value": 0.0,
+            "prev": 0.0,
+            "unit": "usd",
+            "change": null,
+            "change_type": "pct",
+            "better": "up",
+            "tracked": true
+          },
+          {
+            "label": "Revenue per user",
+            "value": 0.0,
+            "prev": 0.0,
+            "unit": "usd",
+            "change": null,
+            "change_type": "pct",
+            "better": "up",
+            "tracked": true
+          },
+          {
+            "label": "Free → paid",
+            "value": 0.0,
+            "prev": 0.0,
+            "unit": "pct",
+            "change": 0.0,
+            "change_type": "pts",
+            "better": "up",
+            "tracked": true
+          },
+          {
+            "label": "Cancelled plans",
+            "value": 0,
+            "prev": 0,
+            "unit": "count",
+            "change": null,
+            "change_type": "pct",
+            "better": "down",
+            "tracked": true
+          }
+        ],
+        "daily_revenue": {
+          "points": [
+            {
+              "date": "2026-11-13",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-11-14",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-11-15",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-11-16",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-11-17",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-11-18",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-11-19",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-11-20",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-11-21",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-11-22",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-11-23",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-11-24",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-11-25",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-11-26",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-11-27",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-11-28",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-11-29",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-11-30",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-12-01",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-12-02",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-12-03",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-12-04",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-12-05",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-12-06",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-12-07",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-12-08",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-12-09",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-12-10",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-12-11",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-12-12",
+              "ads": null,
+              "plans": 0.0
+            }
+          ],
+          "ads_tracked": false
+        },
+        "plan_revenue": [
+          {
+            "plan": "Watch",
+            "users": 1,
+            "revenue": 0.0
+          },
+          {
+            "plan": "Creator",
+            "users": 0,
+            "revenue": 0.0
+          },
+          {
+            "plan": "Studio",
+            "users": 0,
+            "revenue": 0.0
+          }
+        ],
+        "ad_rpm_by_country": [],
+        "ad_rpm_tracked": false,
+        "revenue_by_country": [
+          {
+            "country": "Pakistan",
+            "revenue": 0.0
+          }
+        ],
+        "recent_payments": [
+          {
+            "date": "2026-12-05",
+            "user_id": 112,
+            "label": "U-112",
+            "plan": "Watch",
+            "amount": 1.5,
+            "method": "Safepay",
+            "env": "sandbox",
+            "status": "Pending"
+          },
+          {
+            "date": "2026-12-04",
+            "user_id": 97,
+            "label": "U-97",
+            "plan": "Creator",
+            "amount": 4.99,
+            "method": "Safepay",
+            "env": "sandbox",
+            "status": "Failed"
+          }
+        ]
+      },
+      "90d": {
+        "kpis": [
+          {
+            "label": "Total revenue",
+            "value": 0.0,
+            "prev": 0.0,
+            "unit": "usd",
+            "change": null,
+            "change_type": "pct",
+            "better": "up",
+            "tracked": true
+          },
+          {
+            "label": "Ads revenue",
+            "value": null,
+            "prev": null,
+            "unit": "usd",
+            "change": null,
+            "change_type": null,
+            "better": "up",
+            "tracked": false
+          },
+          {
+            "label": "Plan revenue (MRR)",
+            "value": 0.0,
+            "prev": 0.0,
+            "unit": "usd",
+            "change": null,
+            "change_type": "pct",
+            "better": "up",
+            "tracked": true
+          },
+          {
+            "label": "Revenue per user",
+            "value": 0.0,
+            "prev": 0.0,
+            "unit": "usd",
+            "change": null,
+            "change_type": "pct",
+            "better": "up",
+            "tracked": true
+          },
+          {
+            "label": "Free → paid",
+            "value": 0.0,
+            "prev": 0.0,
+            "unit": "pct",
+            "change": 0.0,
+            "change_type": "pts",
+            "better": "up",
+            "tracked": true
+          },
+          {
+            "label": "Cancelled plans",
+            "value": 0,
+            "prev": 0,
+            "unit": "count",
+            "change": null,
+            "change_type": "pct",
+            "better": "down",
+            "tracked": true
+          }
+        ],
+        "daily_revenue": {
+          "points": [
+            {
+              "date": "2026-09-14",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-09-15",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-09-16",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-09-17",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-09-18",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-09-19",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-09-20",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-09-21",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-09-22",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-09-23",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-09-24",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-09-25",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-09-26",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-09-27",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-09-28",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-09-29",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-09-30",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-10-01",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-10-02",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-10-03",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-10-04",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-10-05",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-10-06",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-10-07",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-10-08",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-10-09",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-10-10",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-10-11",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-10-12",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-10-13",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-10-14",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-10-15",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-10-16",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-10-17",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-10-18",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-10-19",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-10-20",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-10-21",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-10-22",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-10-23",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-10-24",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-10-25",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-10-26",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-10-27",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-10-28",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-10-29",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-10-30",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-10-31",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-11-01",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-11-02",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-11-03",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-11-04",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-11-05",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-11-06",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-11-07",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-11-08",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-11-09",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-11-10",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-11-11",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-11-12",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-11-13",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-11-14",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-11-15",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-11-16",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-11-17",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-11-18",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-11-19",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-11-20",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-11-21",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-11-22",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-11-23",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-11-24",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-11-25",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-11-26",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-11-27",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-11-28",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-11-29",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-11-30",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-12-01",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-12-02",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-12-03",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-12-04",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-12-05",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-12-06",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-12-07",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-12-08",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-12-09",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-12-10",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-12-11",
+              "ads": null,
+              "plans": 0.0
+            },
+            {
+              "date": "2026-12-12",
+              "ads": null,
+              "plans": 0.0
+            }
+          ],
+          "ads_tracked": false
+        },
+        "plan_revenue": [
+          {
+            "plan": "Watch",
+            "users": 1,
+            "revenue": 0.0
+          },
+          {
+            "plan": "Creator",
+            "users": 0,
+            "revenue": 0.0
+          },
+          {
+            "plan": "Studio",
+            "users": 0,
+            "revenue": 0.0
+          }
+        ],
+        "ad_rpm_by_country": [],
+        "ad_rpm_tracked": false,
+        "revenue_by_country": [
+          {
+            "country": "Pakistan",
+            "revenue": 0.0
+          }
+        ],
+        "recent_payments": [
+          {
+            "date": "2026-12-05",
+            "user_id": 112,
+            "label": "U-112",
+            "plan": "Watch",
+            "amount": 1.5,
+            "method": "Safepay",
+            "env": "sandbox",
+            "status": "Pending"
+          },
+          {
+            "date": "2026-12-04",
+            "user_id": 97,
+            "label": "U-97",
+            "plan": "Creator",
+            "amount": 4.99,
+            "method": "Safepay",
+            "env": "sandbox",
+            "status": "Failed"
+          }
+        ]
+      }
+    },
+    "ai_studio": {
+      "7d": {
+        "kpis": [
+          {
+            "label": "Generations",
+            "value": 4,
+            "prev": 3,
+            "unit": "count",
+            "change": 33.3,
+            "change_type": "pct",
+            "better": "up",
+            "tracked": true
+          },
+          {
+            "label": "Creators",
+            "value": 2,
+            "prev": 2,
+            "unit": "count",
+            "change": 0.0,
+            "change_type": "pct",
+            "better": "up",
+            "tracked": true
+          },
+          {
+            "label": "Success rate",
+            "value": 75.0,
+            "prev": 66.7,
+            "unit": "pct",
+            "change": 8.3,
+            "change_type": "pts",
+            "better": "up",
+            "tracked": true
+          },
+          {
+            "label": "Avg generation time",
+            "value": 1950,
+            "prev": 1370,
+            "unit": "seconds",
+            "change": 580,
+            "change_type": "abs",
+            "better": "down",
+            "tracked": true
+          },
+          {
+            "label": "GPU cost (Modal)",
+            "value": null,
+            "prev": null,
+            "unit": "usd",
+            "change": null,
+            "change_type": null,
+            "better": "down",
+            "tracked": false
+          },
+          {
+            "label": "Cost per video",
+            "value": null,
+            "prev": null,
+            "unit": "usd",
+            "change": null,
+            "change_type": null,
+            "better": "down",
+            "tracked": false
+          }
+        ],
+        "per_day": [
+          {
+            "date": "2026-12-06",
+            "generations": 0
+          },
+          {
+            "date": "2026-12-07",
+            "generations": 0
+          },
+          {
+            "date": "2026-12-08",
+            "generations": 0
+          },
+          {
+            "date": "2026-12-09",
+            "generations": 0
+          },
+          {
+            "date": "2026-12-10",
+            "generations": 1
+          },
+          {
+            "date": "2026-12-11",
+            "generations": 0
+          },
+          {
+            "date": "2026-12-12",
+            "generations": 1
+          }
+        ],
+        "by_plan": [
+          {
+            "plan": "Free",
+            "generations": 3,
+            "pct": 75.0
+          },
+          {
+            "plan": "Watch",
+            "generations": 1,
+            "pct": 25.0
+          }
+        ],
+        "prompt_themes": [
+          {
+            "theme": "Animals",
+            "pct": 50.0
+          },
+          {
+            "theme": "Superheroes",
+            "pct": 25.0
+          },
+          {
+            "theme": "Fairy tales",
+            "pct": 25.0
+          },
+          {
+            "theme": "Space",
+            "pct": 0.0
+          },
+          {
+            "theme": "Sports",
+            "pct": 0.0
+          }
+        ],
+        "recent_jobs": [
+          {
+            "job_id": "J-12",
+            "user_id": 112,
+            "label": "U-112",
+            "plan": "Watch",
+            "prompt": "cat pilot",
+            "seconds": 192,
+            "status": "Success",
+            "cost": null
+          },
+          {
+            "job_id": "J-11",
+            "user_id": 97,
+            "label": "U-97",
+            "plan": "Free",
+            "prompt": "robot dinosaur race",
+            "seconds": 4578,
+            "status": "Success",
+            "cost": null
+          },
+          {
+            "job_id": "J-10",
+            "user_id": 97,
+            "label": "U-97",
+            "plan": "Free",
+            "prompt": "princess in space",
+            "seconds": null,
+            "status": "Failed",
+            "cost": null
+          }
+        ]
+      },
+      "30d": {
+        "kpis": [
+          {
+            "label": "Generations",
+            "value": 4,
+            "prev": 3,
+            "unit": "count",
+            "change": 33.3,
+            "change_type": "pct",
+            "better": "up",
+            "tracked": true
+          },
+          {
+            "label": "Creators",
+            "value": 2,
+            "prev": 2,
+            "unit": "count",
+            "change": 0.0,
+            "change_type": "pct",
+            "better": "up",
+            "tracked": true
+          },
+          {
+            "label": "Success rate",
+            "value": 75.0,
+            "prev": 66.7,
+            "unit": "pct",
+            "change": 8.3,
+            "change_type": "pts",
+            "better": "up",
+            "tracked": true
+          },
+          {
+            "label": "Avg generation time",
+            "value": 1950,
+            "prev": 1370,
+            "unit": "seconds",
+            "change": 580,
+            "change_type": "abs",
+            "better": "down",
+            "tracked": true
+          },
+          {
+            "label": "GPU cost (Modal)",
+            "value": null,
+            "prev": null,
+            "unit": "usd",
+            "change": null,
+            "change_type": null,
+            "better": "down",
+            "tracked": false
+          },
+          {
+            "label": "Cost per video",
+            "value": null,
+            "prev": null,
+            "unit": "usd",
+            "change": null,
+            "change_type": null,
+            "better": "down",
+            "tracked": false
+          }
+        ],
+        "per_day": [
+          {
+            "date": "2026-11-13",
+            "generations": 0
+          },
+          {
+            "date": "2026-11-14",
+            "generations": 1
+          },
+          {
+            "date": "2026-11-15",
+            "generations": 0
+          },
+          {
+            "date": "2026-11-16",
+            "generations": 0
+          },
+          {
+            "date": "2026-11-17",
+            "generations": 0
+          },
+          {
+            "date": "2026-11-18",
+            "generations": 0
+          },
+          {
+            "date": "2026-11-19",
+            "generations": 0
+          },
+          {
+            "date": "2026-11-20",
+            "generations": 1
+          },
+          {
+            "date": "2026-11-21",
+            "generations": 0
+          },
+          {
+            "date": "2026-11-22",
+            "generations": 0
+          },
+          {
+            "date": "2026-11-23",
+            "generations": 0
+          },
+          {
+            "date": "2026-11-24",
+            "generations": 0
+          },
+          {
+            "date": "2026-11-25",
+            "generations": 0
+          },
+          {
+            "date": "2026-11-26",
+            "generations": 0
+          },
+          {
+            "date": "2026-11-27",
+            "generations": 0
+          },
+          {
+            "date": "2026-11-28",
+            "generations": 0
+          },
+          {
+            "date": "2026-11-29",
+            "generations": 0
+          },
+          {
+            "date": "2026-11-30",
+            "generations": 0
+          },
+          {
+            "date": "2026-12-01",
+            "generations": 1
+          },
+          {
+            "date": "2026-12-02",
+            "generations": 0
+          },
+          {
+            "date": "2026-12-03",
+            "generations": 0
+          },
+          {
+            "date": "2026-12-04",
+            "generations": 1
+          },
+          {
+            "date": "2026-12-05",
+            "generations": 0
+          },
+          {
+            "date": "2026-12-06",
+            "generations": 0
+          },
+          {
+            "date": "2026-12-07",
+            "generations": 0
+          },
+          {
+            "date": "2026-12-08",
+            "generations": 0
+          },
+          {
+            "date": "2026-12-09",
+            "generations": 0
+          },
+          {
+            "date": "2026-12-10",
+            "generations": 0
+          },
+          {
+            "date": "2026-12-11",
+            "generations": 0
+          },
+          {
+            "date": "2026-12-12",
+            "generations": 0
+          }
+        ],
+        "by_plan": [
+          {
+            "plan": "Free",
+            "generations": 3,
+            "pct": 75.0
+          },
+          {
+            "plan": "Watch",
+            "generations": 1,
+            "pct": 25.0
+          }
+        ],
+        "prompt_themes": [
+          {
+            "theme": "Animals",
+            "pct": 50.0
+          },
+          {
+            "theme": "Superheroes",
+            "pct": 25.0
+          },
+          {
+            "theme": "Fairy tales",
+            "pct": 25.0
+          },
+          {
+            "theme": "Space",
+            "pct": 0.0
+          },
+          {
+            "theme": "Sports",
+            "pct": 0.0
+          }
+        ],
+        "recent_jobs": [
+          {
+            "job_id": "J-12",
+            "user_id": 112,
+            "label": "U-112",
+            "plan": "Watch",
+            "prompt": "cat pilot",
+            "seconds": 192,
+            "status": "Success",
+            "cost": null
+          },
+          {
+            "job_id": "J-11",
+            "user_id": 97,
+            "label": "U-97",
+            "plan": "Free",
+            "prompt": "robot dinosaur race",
+            "seconds": 4578,
+            "status": "Success",
+            "cost": null
+          },
+          {
+            "job_id": "J-10",
+            "user_id": 97,
+            "label": "U-97",
+            "plan": "Free",
+            "prompt": "princess in space",
+            "seconds": null,
+            "status": "Failed",
+            "cost": null
+          }
+        ]
+      },
+      "90d": {
+        "kpis": [
+          {
+            "label": "Generations",
+            "value": 4,
+            "prev": 3,
+            "unit": "count",
+            "change": 33.3,
+            "change_type": "pct",
+            "better": "up",
+            "tracked": true
+          },
+          {
+            "label": "Creators",
+            "value": 2,
+            "prev": 2,
+            "unit": "count",
+            "change": 0.0,
+            "change_type": "pct",
+            "better": "up",
+            "tracked": true
+          },
+          {
+            "label": "Success rate",
+            "value": 75.0,
+            "prev": 66.7,
+            "unit": "pct",
+            "change": 8.3,
+            "change_type": "pts",
+            "better": "up",
+            "tracked": true
+          },
+          {
+            "label": "Avg generation time",
+            "value": 1950,
+            "prev": 1370,
+            "unit": "seconds",
+            "change": 580,
+            "change_type": "abs",
+            "better": "down",
+            "tracked": true
+          },
+          {
+            "label": "GPU cost (Modal)",
+            "value": null,
+            "prev": null,
+            "unit": "usd",
+            "change": null,
+            "change_type": null,
+            "better": "down",
+            "tracked": false
+          },
+          {
+            "label": "Cost per video",
+            "value": null,
+            "prev": null,
+            "unit": "usd",
+            "change": null,
+            "change_type": null,
+            "better": "down",
+            "tracked": false
+          }
+        ],
+        "per_day": [
+          {
+            "date": "2026-09-14",
+            "generations": 0
+          },
+          {
+            "date": "2026-09-15",
+            "generations": 0
+          },
+          {
+            "date": "2026-09-16",
+            "generations": 0
+          },
+          {
+            "date": "2026-09-17",
+            "generations": 0
+          },
+          {
+            "date": "2026-09-18",
+            "generations": 0
+          },
+          {
+            "date": "2026-09-19",
+            "generations": 0
+          },
+          {
+            "date": "2026-09-20",
+            "generations": 1
+          },
+          {
+            "date": "2026-09-21",
+            "generations": 0
+          },
+          {
+            "date": "2026-09-22",
+            "generations": 0
+          },
+          {
+            "date": "2026-09-23",
+            "generations": 0
+          },
+          {
+            "date": "2026-09-24",
+            "generations": 0
+          },
+          {
+            "date": "2026-09-25",
+            "generations": 0
+          },
+          {
+            "date": "2026-09-26",
+            "generations": 0
+          },
+          {
+            "date": "2026-09-27",
+            "generations": 0
+          },
+          {
+            "date": "2026-09-28",
+            "generations": 0
+          },
+          {
+            "date": "2026-09-29",
+            "generations": 0
+          },
+          {
+            "date": "2026-09-30",
+            "generations": 1
+          },
+          {
+            "date": "2026-10-01",
+            "generations": 0
+          },
+          {
+            "date": "2026-10-02",
+            "generations": 1
+          },
+          {
+            "date": "2026-10-03",
+            "generations": 0
+          },
+          {
+            "date": "2026-10-04",
+            "generations": 1
+          },
+          {
+            "date": "2026-10-05",
+            "generations": 1
+          },
+          {
+            "date": "2026-10-06",
+            "generations": 1
+          },
+          {
+            "date": "2026-10-07",
+            "generations": 0
+          },
+          {
+            "date": "2026-10-08",
+            "generations": 0
+          },
+          {
+            "date": "2026-10-09",
+            "generations": 0
+          },
+          {
+            "date": "2026-10-10",
+            "generations": 0
+          },
+          {
+            "date": "2026-10-11",
+            "generations": 0
+          },
+          {
+            "date": "2026-10-12",
+            "generations": 0
+          },
+          {
+            "date": "2026-10-13",
+            "generations": 1
+          },
+          {
+            "date": "2026-10-14",
+            "generations": 0
+          },
+          {
+            "date": "2026-10-15",
+            "generations": 0
+          },
+          {
+            "date": "2026-10-16",
+            "generations": 0
+          },
+          {
+            "date": "2026-10-17",
+            "generations": 0
+          },
+          {
+            "date": "2026-10-18",
+            "generations": 0
+          },
+          {
+            "date": "2026-10-19",
+            "generations": 0
+          },
+          {
+            "date": "2026-10-20",
+            "generations": 1
+          },
+          {
+            "date": "2026-10-21",
+            "generations": 0
+          },
+          {
+            "date": "2026-10-22",
+            "generations": 0
+          },
+          {
+            "date": "2026-10-23",
+            "generations": 0
+          },
+          {
+            "date": "2026-10-24",
+            "generations": 1
+          },
+          {
+            "date": "2026-10-25",
+            "generations": 0
+          },
+          {
+            "date": "2026-10-26",
+            "generations": 0
+          },
+          {
+            "date": "2026-10-27",
+            "generations": 0
+          },
+          {
+            "date": "2026-10-28",
+            "generations": 0
+          },
+          {
+            "date": "2026-10-29",
+            "generations": 1
+          },
+          {
+            "date": "2026-10-30",
+            "generations": 0
+          },
+          {
+            "date": "2026-10-31",
+            "generations": 0
+          },
+          {
+            "date": "2026-11-01",
+            "generations": 0
+          },
+          {
+            "date": "2026-11-02",
+            "generations": 1
+          },
+          {
+            "date": "2026-11-03",
+            "generations": 0
+          },
+          {
+            "date": "2026-11-04",
+            "generations": 0
+          },
+          {
+            "date": "2026-11-05",
+            "generations": 0
+          },
+          {
+            "date": "2026-11-06",
+            "generations": 0
+          },
+          {
+            "date": "2026-11-07",
+            "generations": 0
+          },
+          {
+            "date": "2026-11-08",
+            "generations": 0
+          },
+          {
+            "date": "2026-11-09",
+            "generations": 0
+          },
+          {
+            "date": "2026-11-10",
+            "generations": 0
+          },
+          {
+            "date": "2026-11-11",
+            "generations": 0
+          },
+          {
+            "date": "2026-11-12",
+            "generations": 0
+          },
+          {
+            "date": "2026-11-13",
+            "generations": 0
+          },
+          {
+            "date": "2026-11-14",
+            "generations": 0
+          },
+          {
+            "date": "2026-11-15",
+            "generations": 0
+          },
+          {
+            "date": "2026-11-16",
+            "generations": 1
+          },
+          {
+            "date": "2026-11-17",
+            "generations": 0
+          },
+          {
+            "date": "2026-11-18",
+            "generations": 1
+          },
+          {
+            "date": "2026-11-19",
+            "generations": 0
+          },
+          {
+            "date": "2026-11-20",
+            "generations": 0
+          },
+          {
+            "date": "2026-11-21",
+            "generations": 0
+          },
+          {
+            "date": "2026-11-22",
+            "generations": 0
+          },
+          {
+            "date": "2026-11-23",
+            "generations": 0
+          },
+          {
+            "date": "2026-11-24",
+            "generations": 0
+          },
+          {
+            "date": "2026-11-25",
+            "generations": 0
+          },
+          {
+            "date": "2026-11-26",
+            "generations": 0
+          },
+          {
+            "date": "2026-11-27",
+            "generations": 1
+          },
+          {
+            "date": "2026-11-28",
+            "generations": 0
+          },
+          {
+            "date": "2026-11-29",
+            "generations": 1
+          },
+          {
+            "date": "2026-11-30",
+            "generations": 0
+          },
+          {
+            "date": "2026-12-01",
+            "generations": 0
+          },
+          {
+            "date": "2026-12-02",
+            "generations": 0
+          },
+          {
+            "date": "2026-12-03",
+            "generations": 0
+          },
+          {
+            "date": "2026-12-04",
+            "generations": 0
+          },
+          {
+            "date": "2026-12-05",
+            "generations": 0
+          },
+          {
+            "date": "2026-12-06",
+            "generations": 1
+          },
+          {
+            "date": "2026-12-07",
+            "generations": 0
+          },
+          {
+            "date": "2026-12-08",
+            "generations": 1
+          },
+          {
+            "date": "2026-12-09",
+            "generations": 0
+          },
+          {
+            "date": "2026-12-10",
+            "generations": 0
+          },
+          {
+            "date": "2026-12-11",
+            "generations": 0
+          },
+          {
+            "date": "2026-12-12",
+            "generations": 0
+          }
+        ],
+        "by_plan": [
+          {
+            "plan": "Free",
+            "generations": 3,
+            "pct": 75.0
+          },
+          {
+            "plan": "Watch",
+            "generations": 1,
+            "pct": 25.0
+          }
+        ],
+        "prompt_themes": [
+          {
+            "theme": "Animals",
+            "pct": 50.0
+          },
+          {
+            "theme": "Superheroes",
+            "pct": 25.0
+          },
+          {
+            "theme": "Fairy tales",
+            "pct": 25.0
+          },
+          {
+            "theme": "Space",
+            "pct": 0.0
+          },
+          {
+            "theme": "Sports",
+            "pct": 0.0
+          }
+        ],
+        "recent_jobs": [
+          {
+            "job_id": "J-12",
+            "user_id": 112,
+            "label": "U-112",
+            "plan": "Watch",
+            "prompt": "cat pilot",
+            "seconds": 192,
+            "status": "Success",
+            "cost": null
+          },
+          {
+            "job_id": "J-11",
+            "user_id": 97,
+            "label": "U-97",
+            "plan": "Free",
+            "prompt": "robot dinosaur race",
+            "seconds": 4578,
+            "status": "Success",
+            "cost": null
+          },
+          {
+            "job_id": "J-10",
+            "user_id": 97,
+            "label": "U-97",
+            "plan": "Free",
+            "prompt": "princess in space",
+            "seconds": null,
+            "status": "Failed",
+            "cost": null
+          }
+        ]
+      }
+    }
+  }
+}

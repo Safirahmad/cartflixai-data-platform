@@ -1,0 +1,7 @@
+# Nightly MySQL -> R2 snapshot. Run by cron on the VPS:
+#   15 2 * * *  cd /path/to/mysql-exporter && docker compose run --rm exporter
+services:
+  exporter:
+    build: .
+    env_file: .env
+    network_mode: host          # MySQL listens on 127.0.0.1 only

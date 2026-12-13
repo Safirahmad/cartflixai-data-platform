@@ -1,0 +1,53 @@
+# CartflixAI events stack: Kafka (KRaft, 1 broker) + R2 writer
+# Kafka is reachable only from inside this server (127.0.0.1), never from the internet.
+#
+#   Laravel (server par)  -> localhost:9092 -> Kafka
+#   r2-writer (Docker)    -> kafka:19092    -> Kafka -> Cloudflare R2
+
+services:
+  kafka:
+    image: apache/kafka:4.1.0
+    container_name: cartflix-kafka
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:9092:9092"          # localhost only, no outside access
+    environment:
+      CLUSTER_ID: "${KAFKA_CLUSTER_ID}"   # generate once: kafka-storage.sh random-uuid
+      KAFKA_NODE_ID: 1
+      KAFKA_PROCESS_ROLES: broker,controller
+      KAFKA_LISTENERS: PLAINTEXT://:19092,CONTROLLER://:9093,PLAINTEXT_HOST://:9092
+      KAFKA_ADVERTISED_LISTENERS: PLAINTEXT://kafka:19092,PLAINTEXT_HOST://localhost:9092
+      KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: CONTROLLER:PLAINTEXT,PLAINTEXT:PLAINTEXT,PLAINTEXT_HOST:PLAINTEXT
+      KAFKA_CONTROLLER_LISTENER_NAMES: CONTROLLER
+      KAFKA_INTER_BROKER_LISTENER_NAME: PLAINTEXT
+      KAFKA_CONTROLLER_QUORUM_VOTERS: 1@kafka:9093
+      KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_MIN_ISR: 1
+      KAFKA_GROUP_INITIAL_REBALANCE_DELAY_MS: 0
+      KAFKA_NUM_PARTITIONS: 3
+      KAFKA_AUTO_CREATE_TOPICS_ENABLE: "false"   # topics are created only by the script
+      KAFKA_LOG_RETENTION_HOURS: 168             # 7 din
+      KAFKA_LOG_DIRS: /var/lib/kafka/data
+      KAFKA_HEAP_OPTS: "-Xms512m -Xmx512m"       # keep memory small
+    volumes:
+      - kafka-data:/var/lib/kafka/data           # data survives restarts
+    healthcheck:
+      test: ["CMD-SHELL", "/opt/kafka/bin/kafka-topics.sh --bootstrap-server localhost:9092 --list >/dev/null 2>&1"]
+      interval: 15s
+      timeout: 10s
+      retries: 10
+
+  r2-writer:
+    build: ../r2-writer
+    container_name: cartflix-r2-writer
+    restart: unless-stopped
+    depends_on:
+      kafka:
+        condition: service_healthy
+    env_file: .env
+    environment:
+      KAFKA_BOOTSTRAP: kafka:19092
+
+volumes:
+  kafka-data:

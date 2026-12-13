@@ -1,0 +1,22 @@
+{
+  "name": "cartflix_daily",
+  "schedule": { "quartz_cron_expression": "0 30 2 * * ?", "timezone_id": "UTC" },
+  "max_concurrent_runs": 1,
+  "tasks": [
+    {
+      "task_key": "bronze_silver_gold",
+      "notebook_task": { "notebook_path": "01_daily_pipeline" }
+    },
+    {
+      "task_key": "recommendations",
+      "depends_on": [{ "task_key": "bronze_silver_gold" }],
+      "notebook_task": { "notebook_path": "02_recommendations" }
+    },
+    {
+      "task_key": "analytics_snapshot",
+      "depends_on": [{ "task_key": "bronze_silver_gold" }, { "task_key": "recommendations" }],
+      "notebook_task": { "notebook_path": "03_analytics_snapshot" }
+    }
+  ],
+  "comment": "Serverless compute. Secret scope 'cartflix' holds analytics_ingest_secret (never in code)."
+}
